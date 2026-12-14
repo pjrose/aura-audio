@@ -1,0 +1,9 @@
+{"v":1,"type":"hello","device":"AFP-01","fw":"0.1.0","boot_id":"a123","cap":["encoder","button","oled"]}
+{"v":1,"type":"welcome","session":"h81f","heartbeat_ms":1000}
+{"v":1,"type":"state","session":"h81f","rev":43,"volume_db_x10":-325,"muted":false,"standby":false,"mixer":"online","earc":"earc","codec":"EAC3","channels":6,"sample_rate_hz":48000,"audio_active":true}
+{"v":1,"type":"command","session":"h81f","seq":1,"action":"volume_delta","delta_db_x10":5}
+{"v":1,"type":"command","session":"h81f","seq":2,"action":"toggle_mute"}
+{"v":1,"type":"command","session":"h81f","seq":3,"action":"toggle_standby"}
+{"v":1,"type":"ack","session":"h81f","seq":3,"result":"applied","rev":44}
+{"v":1,"type":"ping","session":"h81f","seq":4}
+{"v":1,"type":"pong","session":"h81f","seq":4}

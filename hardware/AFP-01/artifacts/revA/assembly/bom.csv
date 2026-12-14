@@ -1,0 +1,47 @@
+refs,qty_per_board,state,manufacturer,MPN,value,package,source_or_distributor_lookup
+J1,1,BUY,GCT,USB4105-GF-A,USB4105-GF-A,USB4105,https://www.digikey.com/en/products/detail/gct/USB4105-GF-A/11198441
+D1 D2,2,BUY,ST,USBLC6-2SC6,USBLC6-2SC6,SC6,https://www.digikey.com/en/products/detail/stmicroelectronics/USBLC6-2SC6/1040559
+U1,1,OWN,Raspberry Pi,SC1631,Pico 2,Pico2,https://www.digikey.com/en/products/result?keywords=SC1631
+U2,1,OWN,Nexperia,"74LVC2G17GV,125",74LVC2G17GV,SOT457,https://www.digikey.com/en/products/result?keywords=74LVC2G17GV%2C125
+U3,1,OWN,TI,TPS22918DBVR,TPS22918DBVR,DBV,https://www.digikey.com/en/products/detail/texas-instruments/TPS22918DBVR/5994601
+U4,1,BUY,TI,TPS22918DBVR,TPS22918DBVR,DBV,https://www.digikey.com/en/products/detail/texas-instruments/TPS22918DBVR/5994601
+U5,1,BUY,TI,TPS63030DSKR,TPS63030DSKR,DSK,https://www.digikey.com/en/products/detail/texas-instruments/TPS63030DSKR/1972182
+L1,1,BUY,Bourns,SRP4020TA-1R5M,1.5uH,SRP4020,https://www.digikey.com/en/products/detail/bourns-inc/SRP4020TA-1R5M/4901003
+ENC1,1,OWN,Bourns,EM14A0D-C24-L064N,EM14A0D-C24-L064N,EM14,https://www.digikey.com/en/products/result?keywords=EM14A0D-C24-L064N
+SW1,1,OWN,Omron,B3F-4055,B3F-4055,B3F,https://www.digikey.com/en/products/detail/aratas-formerly-omron-components/B3F-4055/31799
+SW2,1,DNP,Omron,B3F-4055,B3F-4055,B3F,https://www.digikey.com/en/products/detail/aratas-formerly-omron-components/B3F-4055/31799
+J2,1,OWN,Samtec,SSW-120-01-G-S-LL,SSW-120-01-G-S-LL,SSW20,https://www.digikey.com/en/products/result?keywords=SSW-120-01-G-S-LL
+JP1,1,OPEN,,OLED_5V_ENABLE,OLED_5V_ENABLE,Bridge,
+R1 R2,2,BUY,Vishay,CRCW06035K10FKEA,5k1,R0603,https://www.digikey.com/en/products/detail/vishay-dale/CRCW06035K10FKEA/1174748
+R3 R4 R5 R13,4,BUY,Vishay,CRCW06032K20FKEA,2k2,R0603,https://www.digikey.com/en/products/detail/vishay-dale/CRCW06032K20FKEA/1174704
+R6,1,BUY,Vishay,TNPW0603180KBEEA,180k,R0603,https://www.digikey.com/en/products/detail/vishay-dale/TNPW0603180KBEEA/7354956
+R7,1,BUY,Vishay,TNPW060320K0BEEA,20k,R0603,https://www.digikey.com/en/products/detail/vishay-dale/TNPW060320K0BEEA/1857070
+R8 R9,2,BUY,Vishay,CRCW0603100KFKEA,100k,R0603,https://www.digikey.com/en/products/detail/vishay-dale/CRCW0603100KFKEA/1180038
+R10 R11,2,BUY,Vishay,CRCW060333R0FKEA,33R,R0603,https://www.digikey.com/en/products/detail/vishay-dale/CRCW060333R0FKEA/1179638
+R12 R14 R15,3,BUY,Vishay,CRCW06034K70FKEA,4k7,R0603,https://www.digikey.com/en/products/detail/vishay-dale/CRCW06034K70FKEA/1174744
+C1 C2 C9 C12,4,BUY,Murata,GRM188R71H104KA93D,100n,C0603,https://www.digikey.com/en/products/detail/murata-electronics/GRM188R71H104KA93D/587143
+C3 C4 C6 C13 C14,5,BUY,Murata,GRM21BR71C225KA12L,2u2,C0805,https://www.digikey.com/en/products/detail/murata-electronics/GRM21BR71C225KA12L/965948
+C5 C7,2,BUY,Murata,GRM1885C1H222JA01D,2n2,C0603,https://www.digikey.com/en/products/detail/murata-electronics/GRM1885C1H222JA01D/586951
+C8 C10 C11,3,BUY,Murata,GRM31CR71C106KA12L,10u,C1206,https://www.digikey.com/en/products/detail/murata-electronics/GRM31CR71C106KA12L/5027610
+TP1,1,PCB,,VBUS_5V,VBUS_5V,Probe,
+TP2 TP6 TP16,3,PCB,,GND,GND,Probe,
+TP3,1,PCB,,3V3_LOGIC,3V3_LOGIC,Probe,
+TP4,1,PCB,,AUX_SW,AUX_SW,Probe,
+TP5,1,PCB,,ENC_5V,ENC_5V,Probe,
+TP7,1,PCB,,OLED_BC_VDD,OLED_BC_VDD,Probe,
+TP8,1,PCB,,A_RAW,A_RAW,Probe,
+TP9,1,PCB,,B_RAW,B_RAW,Probe,
+TP10,1,PCB,,ENC_A,ENC_A,Probe,
+TP11,1,PCB,,ENC_B,ENC_B,Probe,
+TP12,1,PCB,,SPI_SCK,SPI_SCK,Probe,
+TP13,1,PCB,,SPI_TX,SPI_TX,Probe,
+TP14,1,PCB,,RUN,RUN,Probe,
+TP15,1,PCB,,SWCLK,SWCLK,Probe,
+TP17,1,PCB,,SWDIO,SWDIO,Probe,
+TP18,1,PCB,,BOOST_SW,BOOST_SW,Probe,
+H1 H2 H3 H4 H5 H6,6,PCB,,M3,M3,M3,
+H7 H8 H9 H10,4,PCB,,M2,M2,M2,
+DISP1,1,OWN,Newhaven,NHD-3.12-25664UCW2,option 1 only,off-board,https://newhavendisplay.com/content/specs/NHD-3.12-25664UCW2.pdf
+J2M,1,OWN,Samtec,TSW-120-07-G-S,on DISP1,off-board,https://www.samtec.com/products/tsw-120-07-g-s
+KNOB1,1,INSPECT,unknown,TBD,50 mm nominal,shaft,
+KNOB1_ALT,1,OPTION,Kilo,OESL-90-3-5,31.75 skirt,shaft,https://www.digikey.com/en/products/detail/kilo-international/OESL-90-3-5/710773

@@ -1,0 +1,3 @@
+docs/refs/* -text
+artifacts/** -text
+*.step -text

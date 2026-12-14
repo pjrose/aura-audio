@@ -1,0 +1,25 @@
+AFP-01 A / ENGINEERING REVIEW / HOLD
+> kicad-cli sch erc --exit-code-violations -o C:\Users\<profile>\AppData\Local\Temp\tmpvwdgwfs0\erc D:\aura-audio\front-panel\hardware\AFP-01.kicad_sch
+Found 0 violations
+Saved ERC Report to C:/Users/<profile>/AppData/Local/Temp/tmpvwdgwfs0/erc
+  exit 0
+> kicad-cli pcb drc --refill-zones --schematic-parity --all-track-errors --exit-code-violations -o C:\Users\<profile>\AppData\Local\Temp\tmpvwdgwfs0\drc D:\aura-audio\front-panel\hardware\AFP-01.kicad_pcb
+Found 0 violations
+Found 0 unconnected items
+Found 0 schematic parity issues
+Saved DRC Report to C:/Users/<profile>/AppData/Local/Temp/tmpvwdgwfs0/drc
+  exit 0
+44 references verified by SHA-256, nested zip CRC checked
+42 portable model paths 12 distinct
+71 BOM MPN and population checks, 38 SMT placements, JP1 OPEN and SW2 DNP
+controls.png (4792, 2072)
+enclosure-select.png (3200, 1600)
+enclosure.png (3200, 1600)
+inside.png (4792, 2072)
+rear.png (4792, 2072)
+shaft.png (4792, 2072)
+Job paths, drills, IPC, single-page PDFs, images, test summaries and firmware hashes verified
+AFP-01-A-fabrication-REVIEW.zip 18 files CRC OK
+AFP-01-A-assembly-REVIEW.zip 21 files CRC OK
+AFP-01-A-mechanical-REVIEW.zip 21 files CRC OK
+SHA256SUMS readback OK for 70 files. Manifest and this log excluded. REVIEW ONLY.

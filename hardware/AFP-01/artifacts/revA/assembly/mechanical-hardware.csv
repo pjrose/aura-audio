@@ -1,0 +1,14 @@
+item,qty_standard,qty_two_key,disposition,dimension_or_requirement
+Enclosure,1,1,PRINT AFTER FIT,choose enclosure or enclosure-select PETG
+Rear cover,1,1,PRINT AFTER FIT,back.stl
+Button,1,2,PRINT AFTER FIT,button.stl adjust stop to measured travel
+Retainer,1,2,PROTOTYPE,clip.stl qualify retention
+Insert,6,6,VERIFY,M3 OD4 length5.8 nominal adapt pilot per chosen insert
+Rear screws,6,6,VERIFY,M3 x 18 low profile head OD5.8 nominal
+OLED standoffs,4,4,VERIFY,insulating OD4.5 ID2.24 length11.05 nominal
+OLED fasteners,4,4,VERIFY,M2 x 16 nylon head OD4 nominal
+OLED nuts,4,4,VERIFY,M2 insulated OD envelope4.3 height1.6
+Encoder clamp,1,1,VERIFY,3/8-32 UNEF nut and washer supplied status unknown
+Knob,1,1,VERIFY,see BOM original or approved candidate
+Data cable,1,1,VERIFY,short USB-A to C data cable test actual overmold and retention
+

@@ -1,0 +1,12 @@
+.work/
+__pycache__/
+*.kicad_prl
+*.lck
+~*
+*-backups/
+/build/
+
+# Reference copies stay in the local research archive.
+/hardware/AFP-01/docs/refs/*
+!/hardware/AFP-01/docs/refs/README.md
+!/hardware/AFP-01/docs/refs/sources.csv

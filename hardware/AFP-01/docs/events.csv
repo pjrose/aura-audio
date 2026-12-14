@@ -1,0 +1,1 @@
+utc,run_id,seed,trial,scenario,board_serial,session,seq,rev,edge_us,command_us,confirmed_glass_us,service_ready_us,fresh_state_us,expected_db_x10,actual_db_x10,invalid_edges,drops,usb_errors,unexpected_resets,audio_gaps,temperature_C,outcome,evidence,notes

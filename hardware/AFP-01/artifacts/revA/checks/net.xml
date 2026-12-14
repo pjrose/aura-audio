@@ -1,0 +1,2647 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>D:\aura-audio\front-panel\hardware\AFP-01.kicad_sch</source>
+    <date>2026-12-13T21:39:22</date>
+    <tool>Eeschema 10.0.6</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>AFP-01  |  USB front panel</title>
+        <company>Aura Audio</company>
+        <rev>A REVIEW</rev>
+        <date/>
+        <source>AFP-01.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>100n</value>
+      <footprint>AFP:C0603</footprint>
+      <fields>
+        <field name="MPN">GRM188R71H104KA93D</field>
+        <field name="Assembly">BUY</field>
+        <field name="Footprint">AFP:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="C0603" description=""/>
+      <property name="MPN" value="GRM188R71H104KA93D"/>
+      <property name="Assembly" value="BUY"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a1c35f7a-0373-5d9d-a614-1380f3038c0c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>100n</value>
+      <footprint>AFP:C0603</footprint>
+      <fields>
+        <field name="MPN">GRM188R71H104KA93D</field>
+        <field name="Assembly">BUY</field>
+        <field name="Footprint">AFP:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="C0603" description=""/>
+      <property name="MPN" value="GRM188R71H104KA93D"/>
+      <property name="Assembly" value="BUY"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0cc317e7-b401-5ecc-a5e2-786b71d4eaf7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>2u2</value>
+      <footprint>AFP:C0805</footprint>
+      <fields>
+        <field name="MPN">GRM21BR71C225KA12L</field>
+        <field name="Assembly">BUY</field>
+        <field name="Footprint">AFP:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="C0805" description=""/>
+      <property name="MPN" value="GRM21BR71C225KA12L"/>
+      <property name="Assembly" value="BUY"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b0a706af-b858-53d0-b524-911b35c294cf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>2u2</value>
+      <footprint>AFP:C0805</footprint>
+      <fields>
+        <field name="MPN">GRM21BR71C225KA12L</field>
+        <field name="Assembly">BUY</field>
+        <field name="Footprint">AFP:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="C0805" description=""/>
+      <property name="MPN" value="GRM21BR71C225KA12L"/>
+      <property name="Assembly" value="BUY"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>73fa308a-20fd-54e2-89f2-e86d771a4299</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>2n2</value>
+      <footprint>AFP:C0603</footprint>
+      <fields>
+        <field name="MPN">GRM1885C1H222JA01D</field>
+        <field name="Assembly">BUY</field>
+        <field name="Footprint">AFP:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="C0603" description=""/>
+      <property name="MPN" value="GRM1885C1H222JA01D"/>
+      <property name="Assembly" value="BUY"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>34b34b60-ca3d-5f1f-82c0-98dd7c942a9b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>2u2</value>
+      <footprint>AFP:C0805</footprint>
+      <fields>
+        <field name="MPN">GRM21BR71C225KA12L</field>
+        <field name="Assembly">BUY</field>
+        <field name="Footprint">AFP:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="C0805" description=""/>
+      <property name="MPN" value="GRM21BR71C225KA12L"/>
+      <property name="Assembly" value="BUY"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0087cdb9-a3bd-53c5-abc4-a83eade79e68</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>2n2</value>
+      <footprint>AFP:C0603</footprint>
+      <fields>
+        <field name="MPN">GRM1885C1H222JA01D</field>
+        <field name="Assembly">BUY</field>
+        <field name="Footprint">AFP:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="C0603" description=""/>
+      <property name="MPN" value="GRM1885C1H222JA01D"/>
+      <property name="Assembly" value="BUY"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fa7d5c27-cda4-5428-af80-e2c86c643679</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>10u</value>
+      <footprint>AFP:C1206</footprint>
+      <fields>
+        <field name="MPN">GRM31CR71C106KA12L</field>
+        <field name="Assembly">BUY</field>
+        <field name="Footprint">AFP:C1206</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="C1206" description=""/>
+      <property name="MPN" value="GRM31CR71C106KA12L"/>
+      <property name="Assembly" value="BUY"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>83328596-4f7f-515a-ac63-d6c561c229fa</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C9">
+      <value>100n</value>
+      <footprint>AFP:C0603</footprint>
+      <fields>
+        <field name="MPN">GRM188R71H104KA93D</field>
+        <field name="Assembly">BUY</field>
+        <field name="Footprint">AFP:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="C0603" description=""/>
+      <property name="MPN" value="GRM188R71H104KA93D"/>
+      <property name="Assembly" value="BUY"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dcef1682-e689-5282-ace4-747e69e706e4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C10">
+      <value>10u</value>
+      <footprint>AFP:C1206</footprint>
+      <fields>
+        <field name="MPN">GRM31CR71C106KA12L</field>
+        <field name="Assembly">BUY</field>
+        <field name="Footprint">AFP:C1206</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="C1206" description=""/>
+      <property name="MPN" value="GRM31CR71C106KA12L"/>
+      <property name="Assembly" value="BUY"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f576e315-1e33-5d85-b4e0-a6afa4bcc852</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C11">
+      <value>10u</value>
+      <footprint>AFP:C1206</footprint>
+      <fields>
+        <field name="MPN">GRM31CR71C106KA12L</field>
+        <field name="Assembly">BUY</field>
+        <field name="Footprint">AFP:C1206</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="C1206" description=""/>
+      <property name="MPN" value="GRM31CR71C106KA12L"/>
+      <property name="Assembly" value="BUY"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0b4a2863-0d22-5dae-96d7-8feafcd8723b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C12">
+      <value>100n</value>
+      <footprint>AFP:C0603</footprint>
+      <fields>
+        <field name="MPN">GRM188R71H104KA93D</field>
+        <field name="Assembly">BUY</field>
+        <field name="Footprint">AFP:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="C0603" description=""/>
+      <property name="MPN" value="GRM188R71H104KA93D"/>
+      <property name="Assembly" value="BUY"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0735d524-cf6f-5fb6-afd9-a0053668f1d2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C13">
+      <value>2u2</value>
+      <footprint>AFP:C0805</footprint>
+      <fields>
+        <field name="MPN">GRM21BR71C225KA12L</field>
+        <field name="Assembly">BUY</field>
+        <field name="Footprint">AFP:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="C0805" description=""/>
+      <property name="MPN" value="GRM21BR71C225KA12L"/>
+      <property name="Assembly" value="BUY"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>20b1da17-aa7b-5ace-adbd-81ab89fb8093</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C14">
+      <value>2u2</value>
+      <footprint>AFP:C0805</footprint>
+      <fields>
+        <field name="MPN">GRM21BR71C225KA12L</field>
+        <field name="Assembly">BUY</field>
+        <field name="Footprint">AFP:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="C0805" description=""/>
+      <property name="MPN" value="GRM21BR71C225KA12L"/>
+      <property name="Assembly" value="BUY"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d44c7821-51c1-56cb-8b56-aed331d74e03</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>USBLC6-2SC6</value>
+      <footprint>AFP:SC6</footprint>
+      <fields>
+        <field name="MPN">USBLC6-2SC6</field>
+        <field name="Assembly">BUY</field>
+        <field name="Footprint">AFP:SC6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="SC6" description=""/>
+      <property name="MPN" value="USBLC6-2SC6"/>
+      <property name="Assembly" value="BUY"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fbab505c-edfe-5fdc-b683-788d3d20fb8c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="6"/>
+            <pin num="5"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D2">
+      <value>USBLC6-2SC6</value>
+      <footprint>AFP:SC6</footprint>
+      <fields>
+        <field name="MPN">USBLC6-2SC6</field>
+        <field name="Assembly">BUY</field>
+        <field name="Footprint">AFP:SC6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="SC6" description=""/>
+      <property name="MPN" value="USBLC6-2SC6"/>
+      <property name="Assembly" value="BUY"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>19788bf8-c3f0-5806-89d6-61605deba0f9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="6"/>
+            <pin num="5"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="ENC1">
+      <value>EM14A0D-C24-L064N</value>
+      <footprint>AFP:EM14</footprint>
+      <fields>
+        <field name="MPN">EM14A0D-C24-L064N</field>
+        <field name="Assembly">OWN</field>
+        <field name="Footprint">AFP:EM14</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="EM14" description=""/>
+      <property name="MPN" value="EM14A0D-C24-L064N"/>
+      <property name="Assembly" value="OWN"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>96d8b61e-7bdd-5297-b818-180776f0a312</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="6"/>
+            <pin num="5"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H1">
+      <value>M3</value>
+      <footprint>AFP:M3</footprint>
+      <fields>
+        <field name="MPN">M3</field>
+        <field name="Assembly">PCB</field>
+        <field name="Footprint">AFP:M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="M3" description=""/>
+      <property name="MPN" value="M3"/>
+      <property name="Assembly" value="PCB"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0d91f9da-b28b-574f-9df7-c77fd89742cf</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H2">
+      <value>M3</value>
+      <footprint>AFP:M3</footprint>
+      <fields>
+        <field name="MPN">M3</field>
+        <field name="Assembly">PCB</field>
+        <field name="Footprint">AFP:M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="M3" description=""/>
+      <property name="MPN" value="M3"/>
+      <property name="Assembly" value="PCB"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8c383984-522d-5f00-a8a0-98d8d40afcd2</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H3">
+      <value>M3</value>
+      <footprint>AFP:M3</footprint>
+      <fields>
+        <field name="MPN">M3</field>
+        <field name="Assembly">PCB</field>
+        <field name="Footprint">AFP:M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="M3" description=""/>
+      <property name="MPN" value="M3"/>
+      <property name="Assembly" value="PCB"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>311b12df-c74e-59c6-a03e-3e08084bff0d</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H4">
+      <value>M3</value>
+      <footprint>AFP:M3</footprint>
+      <fields>
+        <field name="MPN">M3</field>
+        <field name="Assembly">PCB</field>
+        <field name="Footprint">AFP:M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="M3" description=""/>
+      <property name="MPN" value="M3"/>
+      <property name="Assembly" value="PCB"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0d20f074-0c78-54f2-b004-b83589664351</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H5">
+      <value>M3</value>
+      <footprint>AFP:M3</footprint>
+      <fields>
+        <field name="MPN">M3</field>
+        <field name="Assembly">PCB</field>
+        <field name="Footprint">AFP:M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="M3" description=""/>
+      <property name="MPN" value="M3"/>
+      <property name="Assembly" value="PCB"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9e714d4f-0deb-57e2-94ba-438dfa62e7ef</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H6">
+      <value>M3</value>
+      <footprint>AFP:M3</footprint>
+      <fields>
+        <field name="MPN">M3</field>
+        <field name="Assembly">PCB</field>
+        <field name="Footprint">AFP:M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="M3" description=""/>
+      <property name="MPN" value="M3"/>
+      <property name="Assembly" value="PCB"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f13ecb9e-3c38-590b-80c2-4f56bc824a7b</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H7">
+      <value>M2</value>
+      <footprint>AFP:M2</footprint>
+      <fields>
+        <field name="MPN">M2</field>
+        <field name="Assembly">PCB</field>
+        <field name="Footprint">AFP:M2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="M2" description=""/>
+      <property name="MPN" value="M2"/>
+      <property name="Assembly" value="PCB"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d1aa2c2a-355d-5940-8192-c25512e926dd</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H8">
+      <value>M2</value>
+      <footprint>AFP:M2</footprint>
+      <fields>
+        <field name="MPN">M2</field>
+        <field name="Assembly">PCB</field>
+        <field name="Footprint">AFP:M2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="M2" description=""/>
+      <property name="MPN" value="M2"/>
+      <property name="Assembly" value="PCB"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fe693e24-3638-5352-81e5-44317d47964e</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H9">
+      <value>M2</value>
+      <footprint>AFP:M2</footprint>
+      <fields>
+        <field name="MPN">M2</field>
+        <field name="Assembly">PCB</field>
+        <field name="Footprint">AFP:M2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="M2" description=""/>
+      <property name="MPN" value="M2"/>
+      <property name="Assembly" value="PCB"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b8474bf3-7683-51e6-995b-43cbed9dced8</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H10">
+      <value>M2</value>
+      <footprint>AFP:M2</footprint>
+      <fields>
+        <field name="MPN">M2</field>
+        <field name="Assembly">PCB</field>
+        <field name="Footprint">AFP:M2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="M2" description=""/>
+      <property name="MPN" value="M2"/>
+      <property name="Assembly" value="PCB"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a81b8d3b-9b7f-503f-bbca-78962fac4b17</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>USB4105-GF-A</value>
+      <footprint>AFP:USB4105</footprint>
+      <fields>
+        <field name="MPN">USB4105-GF-A</field>
+        <field name="Assembly">BUY</field>
+        <field name="Footprint">AFP:USB4105</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="USB4105" description=""/>
+      <property name="MPN" value="USB4105-GF-A"/>
+      <property name="Assembly" value="BUY"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>408e5598-d79e-5ea7-a0a3-86d0899f7c4f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="A1"/>
+            <pin num="A4"/>
+            <pin num="A5"/>
+            <pin num="A6"/>
+            <pin num="A7"/>
+            <pin num="A8"/>
+            <pin num="A9"/>
+            <pin num="A12"/>
+            <pin num="B1"/>
+            <pin num="SH"/>
+            <pin num="B12"/>
+            <pin num="B9"/>
+            <pin num="B8"/>
+            <pin num="B7"/>
+            <pin num="B6"/>
+            <pin num="B5"/>
+            <pin num="B4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>SSW-120-01-G-S-LL</value>
+      <footprint>AFP:SSW20</footprint>
+      <fields>
+        <field name="MPN">SSW-120-01-G-S-LL</field>
+        <field name="Assembly">OWN</field>
+        <field name="Footprint">AFP:SSW20</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="SSW20" description=""/>
+      <property name="MPN" value="SSW-120-01-G-S-LL"/>
+      <property name="Assembly" value="OWN"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3d5b590f-2334-57aa-8d71-9d1766432398</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="20"/>
+            <pin num="19"/>
+            <pin num="18"/>
+            <pin num="17"/>
+            <pin num="16"/>
+            <pin num="15"/>
+            <pin num="14"/>
+            <pin num="13"/>
+            <pin num="12"/>
+            <pin num="11"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JP1">
+      <value>OLED_5V_ENABLE</value>
+      <footprint>AFP:Bridge</footprint>
+      <fields>
+        <field name="MPN">OLED_5V_ENABLE</field>
+        <field name="Assembly">OPEN</field>
+        <field name="Footprint">AFP:Bridge</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="Bridge" description=""/>
+      <property name="MPN" value="OLED_5V_ENABLE"/>
+      <property name="Assembly" value="OPEN"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>989137a7-0c71-59bb-a317-192195d720f2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L1">
+      <value>1.5uH</value>
+      <footprint>AFP:SRP4020</footprint>
+      <fields>
+        <field name="MPN">SRP4020TA-1R5M</field>
+        <field name="Assembly">BUY</field>
+        <field name="Footprint">AFP:SRP4020</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="SRP4020" description=""/>
+      <property name="MPN" value="SRP4020TA-1R5M"/>
+      <property name="Assembly" value="BUY"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f0943cd1-1092-5947-a30b-0c462136f333</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>5k1</value>
+      <footprint>AFP:R0603</footprint>
+      <fields>
+        <field name="MPN">CRCW06035K10FKEA</field>
+        <field name="Assembly">BUY</field>
+        <field name="Footprint">AFP:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="R0603" description=""/>
+      <property name="MPN" value="CRCW06035K10FKEA"/>
+      <property name="Assembly" value="BUY"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>adb85ca5-45ca-5370-a84c-cb7d702c2e16</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>5k1</value>
+      <footprint>AFP:R0603</footprint>
+      <fields>
+        <field name="MPN">CRCW06035K10FKEA</field>
+        <field name="Assembly">BUY</field>
+        <field name="Footprint">AFP:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="R0603" description=""/>
+      <property name="MPN" value="CRCW06035K10FKEA"/>
+      <property name="Assembly" value="BUY"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>215ade94-e1a4-5cbe-bb65-7bd2cd5d0795</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>2k2</value>
+      <footprint>AFP:R0603</footprint>
+      <fields>
+        <field name="MPN">CRCW06032K20FKEA</field>
+        <field name="Assembly">BUY</field>
+        <field name="Footprint">AFP:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="R0603" description=""/>
+      <property name="MPN" value="CRCW06032K20FKEA"/>
+      <property name="Assembly" value="BUY"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6179e7b7-e8e9-5db2-9c1d-bdbfc37a44e1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>2k2</value>
+      <footprint>AFP:R0603</footprint>
+      <fields>
+        <field name="MPN">CRCW06032K20FKEA</field>
+        <field name="Assembly">BUY</field>
+        <field name="Footprint">AFP:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="R0603" description=""/>
+      <property name="MPN" value="CRCW06032K20FKEA"/>
+      <property name="Assembly" value="BUY"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>84ff8e02-f419-5c41-bf18-543a29de1d95</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>2k2</value>
+      <footprint>AFP:R0603</footprint>
+      <fields>
+        <field name="MPN">CRCW06032K20FKEA</field>
+        <field name="Assembly">BUY</field>
+        <field name="Footprint">AFP:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="R0603" description=""/>
+      <property name="MPN" value="CRCW06032K20FKEA"/>
+      <property name="Assembly" value="BUY"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7b621b2f-0afe-537d-a7c3-f4933a13825f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>180k</value>
+      <footprint>AFP:R0603</footprint>
+      <fields>
+        <field name="MPN">TNPW0603180KBEEA</field>
+        <field name="Assembly">BUY</field>
+        <field name="Footprint">AFP:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="R0603" description=""/>
+      <property name="MPN" value="TNPW0603180KBEEA"/>
+      <property name="Assembly" value="BUY"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>13675acb-efaa-5e85-b446-b167e867acf4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>20k</value>
+      <footprint>AFP:R0603</footprint>
+      <fields>
+        <field name="MPN">TNPW060320K0BEEA</field>
+        <field name="Assembly">BUY</field>
+        <field name="Footprint">AFP:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="R0603" description=""/>
+      <property name="MPN" value="TNPW060320K0BEEA"/>
+      <property name="Assembly" value="BUY"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>30ddaca6-de5b-5a61-88fc-d6f25c8c8008</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>100k</value>
+      <footprint>AFP:R0603</footprint>
+      <fields>
+        <field name="MPN">CRCW0603100KFKEA</field>
+        <field name="Assembly">BUY</field>
+        <field name="Footprint">AFP:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="R0603" description=""/>
+      <property name="MPN" value="CRCW0603100KFKEA"/>
+      <property name="Assembly" value="BUY"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1d8c2d26-e007-51c1-b1b6-1dafad888e3a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>100k</value>
+      <footprint>AFP:R0603</footprint>
+      <fields>
+        <field name="MPN">CRCW0603100KFKEA</field>
+        <field name="Assembly">BUY</field>
+        <field name="Footprint">AFP:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="R0603" description=""/>
+      <property name="MPN" value="CRCW0603100KFKEA"/>
+      <property name="Assembly" value="BUY"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c86b576a-7cb0-587f-a63e-825b3a9c53e5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R10">
+      <value>33R</value>
+      <footprint>AFP:R0603</footprint>
+      <fields>
+        <field name="MPN">CRCW060333R0FKEA</field>
+        <field name="Assembly">BUY</field>
+        <field name="Footprint">AFP:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="R0603" description=""/>
+      <property name="MPN" value="CRCW060333R0FKEA"/>
+      <property name="Assembly" value="BUY"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2d2d29df-4437-53ab-9b06-716279ce8258</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R11">
+      <value>33R</value>
+      <footprint>AFP:R0603</footprint>
+      <fields>
+        <field name="MPN">CRCW060333R0FKEA</field>
+        <field name="Assembly">BUY</field>
+        <field name="Footprint">AFP:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="R0603" description=""/>
+      <property name="MPN" value="CRCW060333R0FKEA"/>
+      <property name="Assembly" value="BUY"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9bc6db66-2e9b-56cc-af7a-9085be8aab64</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R12">
+      <value>4k7</value>
+      <footprint>AFP:R0603</footprint>
+      <fields>
+        <field name="MPN">CRCW06034K70FKEA</field>
+        <field name="Assembly">BUY</field>
+        <field name="Footprint">AFP:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="R0603" description=""/>
+      <property name="MPN" value="CRCW06034K70FKEA"/>
+      <property name="Assembly" value="BUY"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>12f3f42e-fb16-5487-b837-6bdc8886cb22</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R13">
+      <value>2k2</value>
+      <footprint>AFP:R0603</footprint>
+      <fields>
+        <field name="MPN">CRCW06032K20FKEA</field>
+        <field name="Assembly">BUY</field>
+        <field name="Footprint">AFP:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="R0603" description=""/>
+      <property name="MPN" value="CRCW06032K20FKEA"/>
+      <property name="Assembly" value="BUY"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7cd1210a-3e8d-5fb3-839a-8be01285cf08</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R14">
+      <value>4k7</value>
+      <footprint>AFP:R0603</footprint>
+      <fields>
+        <field name="MPN">CRCW06034K70FKEA</field>
+        <field name="Assembly">BUY</field>
+        <field name="Footprint">AFP:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="R0603" description=""/>
+      <property name="MPN" value="CRCW06034K70FKEA"/>
+      <property name="Assembly" value="BUY"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6bd801f1-44b9-57bc-94d5-17030110e71f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R15">
+      <value>4k7</value>
+      <footprint>AFP:R0603</footprint>
+      <fields>
+        <field name="MPN">CRCW06034K70FKEA</field>
+        <field name="Assembly">BUY</field>
+        <field name="Footprint">AFP:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="R0603" description=""/>
+      <property name="MPN" value="CRCW06034K70FKEA"/>
+      <property name="Assembly" value="BUY"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>921a0ff6-ea28-5ed1-9a85-48469c79b1fd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW1">
+      <value>B3F-4055</value>
+      <footprint>AFP:B3F</footprint>
+      <fields>
+        <field name="MPN">B3F-4055</field>
+        <field name="Assembly">OWN</field>
+        <field name="Footprint">AFP:B3F</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="B3F" description=""/>
+      <property name="MPN" value="B3F-4055"/>
+      <property name="Assembly" value="OWN"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2beaa46f-f9fc-58d6-9814-1ad38c055737</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW2">
+      <value>B3F-4055</value>
+      <footprint>AFP:B3F</footprint>
+      <fields>
+        <field name="MPN">B3F-4055</field>
+        <field name="Assembly">DNP</field>
+        <field name="Footprint">AFP:B3F</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="B3F" description=""/>
+      <property name="MPN" value="B3F-4055"/>
+      <property name="Assembly" value="DNP"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3a316025-e880-547a-9841-e6bdce185da6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP1">
+      <value>VBUS_5V</value>
+      <footprint>AFP:Probe</footprint>
+      <fields>
+        <field name="MPN">VBUS_5V</field>
+        <field name="Assembly">PCB</field>
+        <field name="Footprint">AFP:Probe</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="Probe" description=""/>
+      <property name="MPN" value="VBUS_5V"/>
+      <property name="Assembly" value="PCB"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7c3bd5d6-f68e-5ebb-a643-f82aa4a5b48f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP2">
+      <value>GND</value>
+      <footprint>AFP:Probe</footprint>
+      <fields>
+        <field name="MPN">GND</field>
+        <field name="Assembly">PCB</field>
+        <field name="Footprint">AFP:Probe</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="Probe" description=""/>
+      <property name="MPN" value="GND"/>
+      <property name="Assembly" value="PCB"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>86ef48af-de89-522e-8908-c0fa41a064e5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP3">
+      <value>3V3_LOGIC</value>
+      <footprint>AFP:Probe</footprint>
+      <fields>
+        <field name="MPN">3V3_LOGIC</field>
+        <field name="Assembly">PCB</field>
+        <field name="Footprint">AFP:Probe</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="Probe" description=""/>
+      <property name="MPN" value="3V3_LOGIC"/>
+      <property name="Assembly" value="PCB"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>526dbe19-aa05-5ceb-b229-a81e5085bd9e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP4">
+      <value>AUX_SW</value>
+      <footprint>AFP:Probe</footprint>
+      <fields>
+        <field name="MPN">AUX_SW</field>
+        <field name="Assembly">PCB</field>
+        <field name="Footprint">AFP:Probe</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="Probe" description=""/>
+      <property name="MPN" value="AUX_SW"/>
+      <property name="Assembly" value="PCB"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>aef46c5b-a5f5-5432-a0e1-af258bca6323</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP5">
+      <value>ENC_5V</value>
+      <footprint>AFP:Probe</footprint>
+      <fields>
+        <field name="MPN">ENC_5V</field>
+        <field name="Assembly">PCB</field>
+        <field name="Footprint">AFP:Probe</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="Probe" description=""/>
+      <property name="MPN" value="ENC_5V"/>
+      <property name="Assembly" value="PCB"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d30124ff-255d-54e8-8588-ebdbafd25a19</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP6">
+      <value>GND</value>
+      <footprint>AFP:Probe</footprint>
+      <fields>
+        <field name="MPN">GND</field>
+        <field name="Assembly">PCB</field>
+        <field name="Footprint">AFP:Probe</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="Probe" description=""/>
+      <property name="MPN" value="GND"/>
+      <property name="Assembly" value="PCB"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a8645982-22f7-5b63-8f51-d334bef87900</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP7">
+      <value>OLED_BC_VDD</value>
+      <footprint>AFP:Probe</footprint>
+      <fields>
+        <field name="MPN">OLED_BC_VDD</field>
+        <field name="Assembly">PCB</field>
+        <field name="Footprint">AFP:Probe</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="Probe" description=""/>
+      <property name="MPN" value="OLED_BC_VDD"/>
+      <property name="Assembly" value="PCB"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1bce1a18-05f5-598f-9920-786aa6cfcaed</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP8">
+      <value>A_RAW</value>
+      <footprint>AFP:Probe</footprint>
+      <fields>
+        <field name="MPN">A_RAW</field>
+        <field name="Assembly">PCB</field>
+        <field name="Footprint">AFP:Probe</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="Probe" description=""/>
+      <property name="MPN" value="A_RAW"/>
+      <property name="Assembly" value="PCB"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0132ee97-6646-5d9d-85ad-52a26f9cedda</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP9">
+      <value>B_RAW</value>
+      <footprint>AFP:Probe</footprint>
+      <fields>
+        <field name="MPN">B_RAW</field>
+        <field name="Assembly">PCB</field>
+        <field name="Footprint">AFP:Probe</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="Probe" description=""/>
+      <property name="MPN" value="B_RAW"/>
+      <property name="Assembly" value="PCB"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c3d49d53-c454-56d3-a3aa-0e059ba2a1ab</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP10">
+      <value>ENC_A</value>
+      <footprint>AFP:Probe</footprint>
+      <fields>
+        <field name="MPN">ENC_A</field>
+        <field name="Assembly">PCB</field>
+        <field name="Footprint">AFP:Probe</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="Probe" description=""/>
+      <property name="MPN" value="ENC_A"/>
+      <property name="Assembly" value="PCB"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a4cf1de5-8539-57bd-a18c-87cfa6997564</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP11">
+      <value>ENC_B</value>
+      <footprint>AFP:Probe</footprint>
+      <fields>
+        <field name="MPN">ENC_B</field>
+        <field name="Assembly">PCB</field>
+        <field name="Footprint">AFP:Probe</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="Probe" description=""/>
+      <property name="MPN" value="ENC_B"/>
+      <property name="Assembly" value="PCB"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e91f6703-4c19-5905-98d6-9eb4b3dc0baa</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP12">
+      <value>SPI_SCK</value>
+      <footprint>AFP:Probe</footprint>
+      <fields>
+        <field name="MPN">SPI_SCK</field>
+        <field name="Assembly">PCB</field>
+        <field name="Footprint">AFP:Probe</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="Probe" description=""/>
+      <property name="MPN" value="SPI_SCK"/>
+      <property name="Assembly" value="PCB"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>72415276-43c7-538f-adc9-e14ba2f27c36</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP13">
+      <value>SPI_TX</value>
+      <footprint>AFP:Probe</footprint>
+      <fields>
+        <field name="MPN">SPI_TX</field>
+        <field name="Assembly">PCB</field>
+        <field name="Footprint">AFP:Probe</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="Probe" description=""/>
+      <property name="MPN" value="SPI_TX"/>
+      <property name="Assembly" value="PCB"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8bbc0a28-10d0-5822-9da7-f5721bc8697e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP14">
+      <value>RUN</value>
+      <footprint>AFP:Probe</footprint>
+      <fields>
+        <field name="MPN">RUN</field>
+        <field name="Assembly">PCB</field>
+        <field name="Footprint">AFP:Probe</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="Probe" description=""/>
+      <property name="MPN" value="RUN"/>
+      <property name="Assembly" value="PCB"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>aefb6966-6680-505e-a14c-40225e6032aa</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP15">
+      <value>SWCLK</value>
+      <footprint>AFP:Probe</footprint>
+      <fields>
+        <field name="MPN">SWCLK</field>
+        <field name="Assembly">PCB</field>
+        <field name="Footprint">AFP:Probe</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="Probe" description=""/>
+      <property name="MPN" value="SWCLK"/>
+      <property name="Assembly" value="PCB"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f3f4495c-b5c9-55e9-a7a8-5fc230a5a64a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP16">
+      <value>GND</value>
+      <footprint>AFP:Probe</footprint>
+      <fields>
+        <field name="MPN">GND</field>
+        <field name="Assembly">PCB</field>
+        <field name="Footprint">AFP:Probe</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="Probe" description=""/>
+      <property name="MPN" value="GND"/>
+      <property name="Assembly" value="PCB"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>411f45a6-64d0-5763-a14a-e98a386561f0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP17">
+      <value>SWDIO</value>
+      <footprint>AFP:Probe</footprint>
+      <fields>
+        <field name="MPN">SWDIO</field>
+        <field name="Assembly">PCB</field>
+        <field name="Footprint">AFP:Probe</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="Probe" description=""/>
+      <property name="MPN" value="SWDIO"/>
+      <property name="Assembly" value="PCB"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9bf4f7f1-1bbe-5e39-bdc3-db96371d4c83</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP18">
+      <value>BOOST_SW</value>
+      <footprint>AFP:Probe</footprint>
+      <fields>
+        <field name="MPN">BOOST_SW</field>
+        <field name="Assembly">PCB</field>
+        <field name="Footprint">AFP:Probe</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="Probe" description=""/>
+      <property name="MPN" value="BOOST_SW"/>
+      <property name="Assembly" value="PCB"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8c16b6d1-066f-50b0-b3dd-95439ca892c4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>Pico 2</value>
+      <footprint>AFP:Pico2</footprint>
+      <fields>
+        <field name="MPN">SC1631</field>
+        <field name="Assembly">OWN</field>
+        <field name="Footprint">AFP:Pico2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="Pico2" description=""/>
+      <property name="MPN" value="SC1631"/>
+      <property name="Assembly" value="OWN"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>61d9cca1-501e-56c0-bfaf-948d2eaf8bf4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="23"/>
+            <pin num="24"/>
+            <pin num="25"/>
+            <pin num="26"/>
+            <pin num="27"/>
+            <pin num="D"/>
+            <pin num="C"/>
+            <pin num="B"/>
+            <pin num="A"/>
+            <pin num="TP7"/>
+            <pin num="TP6"/>
+            <pin num="TP5"/>
+            <pin num="TP4"/>
+            <pin num="TP3"/>
+            <pin num="TP2"/>
+            <pin num="TP1"/>
+            <pin num="D3"/>
+            <pin num="D2"/>
+            <pin num="D1"/>
+            <pin num="40"/>
+            <pin num="39"/>
+            <pin num="38"/>
+            <pin num="37"/>
+            <pin num="36"/>
+            <pin num="35"/>
+            <pin num="34"/>
+            <pin num="33"/>
+            <pin num="32"/>
+            <pin num="31"/>
+            <pin num="30"/>
+            <pin num="29"/>
+            <pin num="28"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>74LVC2G17GV</value>
+      <footprint>AFP:SOT457</footprint>
+      <fields>
+        <field name="MPN">74LVC2G17GV,125</field>
+        <field name="Assembly">OWN</field>
+        <field name="Footprint">AFP:SOT457</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="SOT457" description=""/>
+      <property name="MPN" value="74LVC2G17GV,125"/>
+      <property name="Assembly" value="OWN"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cec20521-9f7b-58fc-846e-5476d0a63470</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="6"/>
+            <pin num="5"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>TPS22918DBVR</value>
+      <footprint>AFP:DBV</footprint>
+      <fields>
+        <field name="MPN">TPS22918DBVR</field>
+        <field name="Assembly">OWN</field>
+        <field name="Footprint">AFP:DBV</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="DBV" description=""/>
+      <property name="MPN" value="TPS22918DBVR"/>
+      <property name="Assembly" value="OWN"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c69fbb58-4fb1-5a66-af2a-11b886247451</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="6"/>
+            <pin num="5"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U4">
+      <value>TPS22918DBVR</value>
+      <footprint>AFP:DBV</footprint>
+      <fields>
+        <field name="MPN">TPS22918DBVR</field>
+        <field name="Assembly">BUY</field>
+        <field name="Footprint">AFP:DBV</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="DBV" description=""/>
+      <property name="MPN" value="TPS22918DBVR"/>
+      <property name="Assembly" value="BUY"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a7bb9e17-c43b-509a-94d3-68d54ae473f7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="6"/>
+            <pin num="5"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U5">
+      <value>TPS63030DSKR</value>
+      <footprint>AFP:DSK</footprint>
+      <fields>
+        <field name="MPN">TPS63030DSKR</field>
+        <field name="Assembly">BUY</field>
+        <field name="Footprint">AFP:DSK</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AFP" part="DSK" description=""/>
+      <property name="MPN" value="TPS63030DSKR"/>
+      <property name="Assembly" value="BUY"/>
+      <property name="Sheetname" value="AFP-01"/>
+      <property name="Sheetfile" value="AFP-01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b3fef02e-bee5-585f-8afd-f16c998b637e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="11"/>
+            <pin num="10"/>
+            <pin num="9"/>
+            <pin num="8"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="AFP" part="B3F">
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">B3F</field>
+        <field name="Footprint">AFP:B3F</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="AFP" part="Bridge">
+      <fields>
+        <field name="Reference">JP</field>
+        <field name="Value">Bridge</field>
+        <field name="Footprint">AFP:Bridge</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="AFP" part="C0603">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C0603</field>
+        <field name="Footprint">AFP:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="AFP" part="C0805">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C0805</field>
+        <field name="Footprint">AFP:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="AFP" part="C1206">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C1206</field>
+        <field name="Footprint">AFP:C1206</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="AFP" part="DBV">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">DBV</field>
+        <field name="Footprint">AFP:DBV</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="ON" type="input"/>
+        <pin num="4" name="CT" type="passive"/>
+        <pin num="5" name="QOD" type="passive"/>
+        <pin num="6" name="OUT" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="AFP" part="DSK">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">DSK</field>
+        <field name="Footprint">AFP:DSK</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OUT" type="power_out"/>
+        <pin num="2" name="L2" type="passive"/>
+        <pin num="3" name="PGND" type="power_in"/>
+        <pin num="4" name="L1" type="passive"/>
+        <pin num="5" name="IN" type="power_in"/>
+        <pin num="6" name="EN" type="input"/>
+        <pin num="7" name="PS" type="input"/>
+        <pin num="8" name="VINA" type="power_in"/>
+        <pin num="9" name="GND" type="power_in"/>
+        <pin num="10" name="FB" type="input"/>
+        <pin num="11" name="EP" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="AFP" part="EM14">
+      <fields>
+        <field name="Reference">ENC</field>
+        <field name="Value">EM14</field>
+        <field name="Footprint">AFP:EM14</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="-" type="passive"/>
+        <pin num="2" name="A" type="output"/>
+        <pin num="3" name="SW1" type="passive"/>
+        <pin num="4" name="SW2" type="passive"/>
+        <pin num="5" name="+" type="passive"/>
+        <pin num="6" name="B" type="output"/>
+      </pins>
+    </libpart>
+    <libpart lib="AFP" part="M2">
+      <fields>
+        <field name="Reference">H</field>
+        <field name="Value">M2</field>
+        <field name="Footprint">AFP:M2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+    </libpart>
+    <libpart lib="AFP" part="M3">
+      <fields>
+        <field name="Reference">H</field>
+        <field name="Value">M3</field>
+        <field name="Footprint">AFP:M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+    </libpart>
+    <libpart lib="AFP" part="Pico2">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Pico2</field>
+        <field name="Footprint">AFP:Pico2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GP0" type="passive"/>
+        <pin num="2" name="GP1" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+        <pin num="4" name="GP2" type="input"/>
+        <pin num="5" name="GP3" type="input"/>
+        <pin num="6" name="GP4" type="passive"/>
+        <pin num="7" name="GP5" type="passive"/>
+        <pin num="8" name="GND" type="passive"/>
+        <pin num="9" name="GP6" type="passive"/>
+        <pin num="10" name="GP7" type="passive"/>
+        <pin num="11" name="GP8" type="passive"/>
+        <pin num="12" name="GP9" type="passive"/>
+        <pin num="13" name="GND" type="passive"/>
+        <pin num="14" name="GP10" type="passive"/>
+        <pin num="15" name="GP11" type="passive"/>
+        <pin num="16" name="GP12" type="passive"/>
+        <pin num="17" name="GP13" type="input"/>
+        <pin num="18" name="GND" type="passive"/>
+        <pin num="19" name="GP14" type="input"/>
+        <pin num="20" name="GP15" type="passive"/>
+        <pin num="21" name="GP16" type="output"/>
+        <pin num="22" name="GP17" type="output"/>
+        <pin num="23" name="GND" type="passive"/>
+        <pin num="24" name="GP18" type="output"/>
+        <pin num="25" name="GP19" type="output"/>
+        <pin num="26" name="GP20" type="output"/>
+        <pin num="27" name="GP21" type="output"/>
+        <pin num="28" name="GND" type="passive"/>
+        <pin num="29" name="GP22" type="output"/>
+        <pin num="30" name="RUN" type="input"/>
+        <pin num="31" name="GP26" type="output"/>
+        <pin num="32" name="GP27" type="passive"/>
+        <pin num="33" name="AGND" type="passive"/>
+        <pin num="34" name="GP28" type="passive"/>
+        <pin num="35" name="ADC_REF" type="passive"/>
+        <pin num="36" name="3V3" type="power_out"/>
+        <pin num="37" name="3V3_EN" type="passive"/>
+        <pin num="38" name="GND" type="passive"/>
+        <pin num="39" name="VSYS" type="passive"/>
+        <pin num="40" name="VBUS" type="power_in"/>
+        <pin num="A" name="ShellA" type="passive"/>
+        <pin num="B" name="ShellB" type="passive"/>
+        <pin num="C" name="ShellC" type="passive"/>
+        <pin num="D" name="ShellD" type="passive"/>
+        <pin num="D1" name="SWCLK" type="passive"/>
+        <pin num="D2" name="GND" type="passive"/>
+        <pin num="D3" name="SWDIO" type="passive"/>
+        <pin num="TP1" name="GND" type="passive"/>
+        <pin num="TP2" name="DM" type="bidirectional"/>
+        <pin num="TP3" name="DP" type="bidirectional"/>
+        <pin num="TP4" name="PS" type="passive"/>
+        <pin num="TP5" name="LED" type="passive"/>
+        <pin num="TP6" name="BOOTSEL" type="passive"/>
+        <pin num="TP7" name="1V1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="AFP" part="Probe">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">Probe</field>
+        <field name="Footprint">AFP:Probe</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="AFP" part="R0603">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R0603</field>
+        <field name="Footprint">AFP:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="AFP" part="SC6">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">SC6</field>
+        <field name="Footprint">AFP:SC6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IO1" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="IO2" type="passive"/>
+        <pin num="4" name="IO2" type="passive"/>
+        <pin num="5" name="VBUS" type="passive"/>
+        <pin num="6" name="IO1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="AFP" part="SOT457">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SOT457</field>
+        <field name="Footprint">AFP:SOT457</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1A" type="input"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="2A" type="input"/>
+        <pin num="4" name="2Y" type="output"/>
+        <pin num="5" name="VCC" type="power_in"/>
+        <pin num="6" name="1Y" type="output"/>
+      </pins>
+    </libpart>
+    <libpart lib="AFP" part="SRP4020">
+      <fields>
+        <field name="Reference">L</field>
+        <field name="Value">SRP4020</field>
+        <field name="Footprint">AFP:SRP4020</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="AFP" part="SSW20">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">SSW20</field>
+        <field name="Footprint">AFP:SSW20</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VSS" type="passive"/>
+        <pin num="2" name="VDD" type="passive"/>
+        <pin num="3" name="BC_VDD" type="passive"/>
+        <pin num="4" name="DC" type="passive"/>
+        <pin num="5" name="WR" type="passive"/>
+        <pin num="6" name="RD" type="passive"/>
+        <pin num="7" name="SCLK" type="passive"/>
+        <pin num="8" name="SDIN" type="passive"/>
+        <pin num="9" name="NC" type="passive"/>
+        <pin num="10" name="DB3" type="passive"/>
+        <pin num="11" name="DB4" type="passive"/>
+        <pin num="12" name="DB5" type="passive"/>
+        <pin num="13" name="DB6" type="passive"/>
+        <pin num="14" name="DB7" type="passive"/>
+        <pin num="15" name="NC" type="passive"/>
+        <pin num="16" name="RESET" type="passive"/>
+        <pin num="17" name="CS" type="passive"/>
+        <pin num="18" name="NC" type="passive"/>
+        <pin num="19" name="BS1" type="passive"/>
+        <pin num="20" name="BS0" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="AFP" part="USB4105">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">USB4105</field>
+        <field name="Footprint">AFP:USB4105</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="A1" name="GND" type="power_out"/>
+        <pin num="A4" name="VBUS" type="power_out"/>
+        <pin num="A5" name="CC1" type="passive"/>
+        <pin num="A6" name="D+" type="passive"/>
+        <pin num="A7" name="D-" type="passive"/>
+        <pin num="A8" name="SBU1" type="passive"/>
+        <pin num="A9" name="VBUS" type="passive"/>
+        <pin num="A12" name="GND" type="passive"/>
+        <pin num="B1" name="GND" type="passive"/>
+        <pin num="B4" name="VBUS" type="passive"/>
+        <pin num="B5" name="CC2" type="passive"/>
+        <pin num="B6" name="D+" type="passive"/>
+        <pin num="B7" name="D-" type="passive"/>
+        <pin num="B8" name="SBU2" type="passive"/>
+        <pin num="B9" name="VBUS" type="passive"/>
+        <pin num="B12" name="GND" type="passive"/>
+        <pin num="SH" name="Shell" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="AFP">
+      <uri>${KIPRJMOD}/libraries/AFP.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/3V3_LOGIC" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="C13" pin="1" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="VDD_2" pintype="passive"/>
+      <node ref="R12" pin="1" pintype="passive"/>
+      <node ref="R14" pin="2" pintype="passive"/>
+      <node ref="R15" pin="2" pintype="passive"/>
+      <node ref="TP3" pin="1" pintype="passive"/>
+      <node ref="U1" pin="36" pinfunction="3V3_36" pintype="power_out"/>
+      <node ref="U2" pin="5" pinfunction="VCC_5" pintype="power_in"/>
+    </net>
+    <net code="2" name="/AUX_EN" class="Default">
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="U1" pin="29" pinfunction="GP22_29" pintype="output"/>
+      <node ref="U4" pin="3" pinfunction="ON_3" pintype="input"/>
+    </net>
+    <net code="3" name="/AUX_SW" class="Default">
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="TP4" pin="1" pintype="passive"/>
+      <node ref="U3" pin="1" pinfunction="IN_1" pintype="power_in"/>
+      <node ref="U4" pin="5" pinfunction="QOD_5" pintype="passive"/>
+      <node ref="U4" pin="6" pinfunction="OUT_6" pintype="power_out"/>
+      <node ref="U5" pin="5" pinfunction="IN_5" pintype="power_in"/>
+      <node ref="U5" pin="7" pinfunction="PS_7" pintype="input"/>
+      <node ref="U5" pin="8" pinfunction="VINA_8" pintype="power_in"/>
+    </net>
+    <net code="4" name="/A_RAW" class="Default">
+      <node ref="ENC1" pin="2" pinfunction="A_2" pintype="output"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+      <node ref="TP8" pin="1" pintype="passive"/>
+      <node ref="U2" pin="1" pinfunction="1A_1" pintype="input"/>
+    </net>
+    <net code="5" name="/BOOST_SW" class="Default">
+      <node ref="JP1" pin="1" pintype="passive"/>
+      <node ref="TP18" pin="1" pintype="passive"/>
+      <node ref="U3" pin="5" pinfunction="QOD_5" pintype="passive"/>
+      <node ref="U3" pin="6" pinfunction="OUT_6" pintype="power_out"/>
+    </net>
+    <net code="6" name="/B_RAW" class="Default">
+      <node ref="ENC1" pin="6" pinfunction="B_6" pintype="output"/>
+      <node ref="R9" pin="1" pintype="passive"/>
+      <node ref="TP9" pin="1" pintype="passive"/>
+      <node ref="U2" pin="3" pinfunction="2A_3" pintype="input"/>
+    </net>
+    <net code="7" name="/CC1" class="Default">
+      <node ref="D2" pin="1" pinfunction="IO1_1" pintype="passive"/>
+      <node ref="D2" pin="6" pinfunction="IO1_6" pintype="passive"/>
+      <node ref="J1" pin="A5" pinfunction="CC1_A5" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+    </net>
+    <net code="8" name="/CC2" class="Default">
+      <node ref="D2" pin="3" pinfunction="IO2_3" pintype="passive"/>
+      <node ref="D2" pin="4" pinfunction="IO2_4" pintype="passive"/>
+      <node ref="J1" pin="B5" pinfunction="CC2_B5" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+    </net>
+    <net code="9" name="/CT3" class="Default">
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="U3" pin="4" pinfunction="CT_4" pintype="passive"/>
+    </net>
+    <net code="10" name="/CT4" class="Default">
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="U4" pin="4" pinfunction="CT_4" pintype="passive"/>
+    </net>
+    <net code="11" name="/ENC_5V" class="Default">
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="ENC1" pin="5" pinfunction="+_5" pintype="passive"/>
+      <node ref="R6" pin="1" pintype="passive"/>
+      <node ref="TP5" pin="1" pintype="passive"/>
+      <node ref="U5" pin="1" pinfunction="OUT_1" pintype="power_out"/>
+    </net>
+    <net code="12" name="/ENC_A" class="Default">
+      <node ref="TP10" pin="1" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="GP2_4" pintype="input"/>
+      <node ref="U2" pin="6" pinfunction="1Y_6" pintype="output"/>
+    </net>
+    <net code="13" name="/ENC_B" class="Default">
+      <node ref="TP11" pin="1" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="GP3_5" pintype="input"/>
+      <node ref="U2" pin="4" pinfunction="2Y_4" pintype="output"/>
+    </net>
+    <net code="14" name="/FB" class="Default">
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+      <node ref="U5" pin="10" pinfunction="FB_10" pintype="input"/>
+    </net>
+    <net code="15" name="/GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="C13" pin="2" pintype="passive"/>
+      <node ref="C14" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="D1" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="D2" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="ENC1" pin="1" pinfunction="-_1" pintype="passive"/>
+      <node ref="J1" pin="A1" pinfunction="GND_A1" pintype="power_out"/>
+      <node ref="J1" pin="A12" pinfunction="GND_A12" pintype="passive"/>
+      <node ref="J1" pin="B1" pinfunction="GND_B1" pintype="passive"/>
+      <node ref="J1" pin="B12" pinfunction="GND_B12" pintype="passive"/>
+      <node ref="J1" pin="SH" pinfunction="Shell_SH" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="VSS_1" pintype="passive"/>
+      <node ref="J2" pin="10" pinfunction="DB3_10" pintype="passive"/>
+      <node ref="J2" pin="11" pinfunction="DB4_11" pintype="passive"/>
+      <node ref="J2" pin="12" pinfunction="DB5_12" pintype="passive"/>
+      <node ref="J2" pin="13" pinfunction="DB6_13" pintype="passive"/>
+      <node ref="J2" pin="14" pinfunction="DB7_14" pintype="passive"/>
+      <node ref="J2" pin="19" pinfunction="BS1_19" pintype="passive"/>
+      <node ref="J2" pin="20" pinfunction="BS0_20" pintype="passive"/>
+      <node ref="J2" pin="5" pinfunction="WR_5" pintype="passive"/>
+      <node ref="J2" pin="6" pinfunction="RD_6" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="R13" pin="2" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="R9" pin="2" pintype="passive"/>
+      <node ref="SW1" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="SW1" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="SW2" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="SW2" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="TP16" pin="1" pintype="passive"/>
+      <node ref="TP2" pin="1" pintype="passive"/>
+      <node ref="TP6" pin="1" pintype="passive"/>
+      <node ref="U1" pin="13" pinfunction="GND_13" pintype="passive"/>
+      <node ref="U1" pin="18" pinfunction="GND_18" pintype="passive"/>
+      <node ref="U1" pin="23" pinfunction="GND_23" pintype="passive"/>
+      <node ref="U1" pin="28" pinfunction="GND_28" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="U1" pin="33" pinfunction="AGND_33" pintype="passive"/>
+      <node ref="U1" pin="38" pinfunction="GND_38" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="GND_8" pintype="passive"/>
+      <node ref="U1" pin="A" pinfunction="ShellA_A" pintype="passive"/>
+      <node ref="U1" pin="B" pinfunction="ShellB_B" pintype="passive"/>
+      <node ref="U1" pin="C" pinfunction="ShellC_C" pintype="passive"/>
+      <node ref="U1" pin="D" pinfunction="ShellD_D" pintype="passive"/>
+      <node ref="U1" pin="D2" pinfunction="GND_D2" pintype="passive"/>
+      <node ref="U1" pin="TP1" pinfunction="GND_TP1" pintype="passive"/>
+      <node ref="U2" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U3" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U4" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U5" pin="11" pinfunction="EP_11" pintype="power_in"/>
+      <node ref="U5" pin="3" pinfunction="PGND_3" pintype="power_in"/>
+      <node ref="U5" pin="9" pinfunction="GND_9" pintype="power_in"/>
+    </net>
+    <net code="16" name="/KEY_N" class="Default">
+      <node ref="R14" pin="1" pintype="passive"/>
+      <node ref="SW1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="SW1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="19" pinfunction="GP14_19" pintype="input"/>
+    </net>
+    <net code="17" name="/LX1" class="Default">
+      <node ref="L1" pin="2" pintype="passive"/>
+      <node ref="U5" pin="4" pinfunction="L1_4" pintype="passive"/>
+    </net>
+    <net code="18" name="/LX2" class="Default">
+      <node ref="L1" pin="1" pintype="passive"/>
+      <node ref="U5" pin="2" pinfunction="L2_2" pintype="passive"/>
+    </net>
+    <net code="19" name="/OLED_BC_VDD" class="Default">
+      <node ref="C14" pin="1" pintype="passive"/>
+      <node ref="J2" pin="3" pinfunction="BC_VDD_3" pintype="passive"/>
+      <node ref="JP1" pin="2" pintype="passive"/>
+      <node ref="TP7" pin="1" pintype="passive"/>
+    </net>
+    <net code="20" name="/OLED_CS_N" class="Default">
+      <node ref="J2" pin="17" pinfunction="CS_17" pintype="passive"/>
+      <node ref="R12" pin="2" pintype="passive"/>
+      <node ref="U1" pin="22" pinfunction="GP17_22" pintype="output"/>
+    </net>
+    <net code="21" name="/OLED_DC" class="Default">
+      <node ref="J2" pin="4" pinfunction="DC_4" pintype="passive"/>
+      <node ref="U1" pin="21" pinfunction="GP16_21" pintype="output"/>
+    </net>
+    <net code="22" name="/OLED_EN" class="Default">
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="U1" pin="27" pinfunction="GP21_27" pintype="output"/>
+      <node ref="U3" pin="3" pinfunction="ON_3" pintype="input"/>
+    </net>
+    <net code="23" name="/OLED_RST_N" class="Default">
+      <node ref="J2" pin="16" pinfunction="RESET_16" pintype="passive"/>
+      <node ref="R13" pin="1" pintype="passive"/>
+      <node ref="U1" pin="26" pinfunction="GP20_26" pintype="output"/>
+    </net>
+    <net code="24" name="/REG_EN" class="Default">
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="U1" pin="31" pinfunction="GP26_31" pintype="output"/>
+      <node ref="U5" pin="6" pinfunction="EN_6" pintype="input"/>
+    </net>
+    <net code="25" name="/RUN" class="Default">
+      <node ref="TP14" pin="1" pintype="passive"/>
+      <node ref="U1" pin="30" pinfunction="RUN_30" pintype="input"/>
+    </net>
+    <net code="26" name="/SCK_SRC" class="Default">
+      <node ref="R10" pin="1" pintype="passive"/>
+      <node ref="U1" pin="24" pinfunction="GP18_24" pintype="output"/>
+    </net>
+    <net code="27" name="/SDI_SRC" class="Default">
+      <node ref="R11" pin="1" pintype="passive"/>
+      <node ref="U1" pin="25" pinfunction="GP19_25" pintype="output"/>
+    </net>
+    <net code="28" name="/SELECT_N" class="Default">
+      <node ref="R15" pin="1" pintype="passive"/>
+      <node ref="SW2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="SW2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="17" pinfunction="GP13_17" pintype="input"/>
+    </net>
+    <net code="29" name="/SPI_SCK" class="Default">
+      <node ref="J2" pin="7" pinfunction="SCLK_7" pintype="passive"/>
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="TP12" pin="1" pintype="passive"/>
+    </net>
+    <net code="30" name="/SPI_TX" class="Default">
+      <node ref="J2" pin="8" pinfunction="SDIN_8" pintype="passive"/>
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="TP13" pin="1" pintype="passive"/>
+    </net>
+    <net code="31" name="/SWCLK" class="Default">
+      <node ref="TP15" pin="1" pintype="passive"/>
+      <node ref="U1" pin="D1" pinfunction="SWCLK_D1" pintype="passive"/>
+    </net>
+    <net code="32" name="/SWDIO" class="Default">
+      <node ref="TP17" pin="1" pintype="passive"/>
+      <node ref="U1" pin="D3" pinfunction="SWDIO_D3" pintype="passive"/>
+    </net>
+    <net code="33" name="/USB_DM" class="Default">
+      <node ref="D1" pin="1" pinfunction="IO1_1" pintype="passive"/>
+      <node ref="D1" pin="6" pinfunction="IO1_6" pintype="passive"/>
+      <node ref="J1" pin="A7" pinfunction="D-_A7" pintype="passive"/>
+      <node ref="J1" pin="B7" pinfunction="D-_B7" pintype="passive"/>
+      <node ref="U1" pin="TP2" pinfunction="DM_TP2" pintype="bidirectional"/>
+    </net>
+    <net code="34" name="/USB_DP" class="Default">
+      <node ref="D1" pin="3" pinfunction="IO2_3" pintype="passive"/>
+      <node ref="D1" pin="4" pinfunction="IO2_4" pintype="passive"/>
+      <node ref="J1" pin="A6" pinfunction="D+_A6" pintype="passive"/>
+      <node ref="J1" pin="B6" pinfunction="D+_B6" pintype="passive"/>
+      <node ref="U1" pin="TP3" pinfunction="DP_TP3" pintype="bidirectional"/>
+    </net>
+    <net code="35" name="/VBUS_5V" class="Default">
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="D1" pin="5" pinfunction="VBUS_5" pintype="passive"/>
+      <node ref="D2" pin="5" pinfunction="VBUS_5" pintype="passive"/>
+      <node ref="J1" pin="A4" pinfunction="VBUS_A4" pintype="power_out"/>
+      <node ref="J1" pin="A9" pinfunction="VBUS_A9" pintype="passive"/>
+      <node ref="J1" pin="B4" pinfunction="VBUS_B4" pintype="passive"/>
+      <node ref="J1" pin="B9" pinfunction="VBUS_B9" pintype="passive"/>
+      <node ref="TP1" pin="1" pintype="passive"/>
+      <node ref="U1" pin="40" pinfunction="VBUS_40" pintype="power_in"/>
+      <node ref="U4" pin="1" pinfunction="IN_1" pintype="power_in"/>
+    </net>
+    <net code="36" name="unconnected-(ENC1-SW1-Pad3)" class="Default">
+      <node ref="ENC1" pin="3" pinfunction="SW1_3" pintype="passive+no_connect"/>
+    </net>
+    <net code="37" name="unconnected-(ENC1-SW2-Pad4)" class="Default">
+      <node ref="ENC1" pin="4" pinfunction="SW2_4" pintype="passive+no_connect"/>
+    </net>
+    <net code="38" name="unconnected-(J1-SBU1-PadA8)" class="Default">
+      <node ref="J1" pin="A8" pinfunction="SBU1_A8" pintype="passive+no_connect"/>
+    </net>
+    <net code="39" name="unconnected-(J1-SBU2-PadB8)" class="Default">
+      <node ref="J1" pin="B8" pinfunction="SBU2_B8" pintype="passive+no_connect"/>
+    </net>
+    <net code="40" name="unconnected-(J2-NC-Pad9)" class="Default">
+      <node ref="J2" pin="9" pinfunction="NC_9" pintype="passive+no_connect"/>
+    </net>
+    <net code="41" name="unconnected-(J2-NC-Pad15)" class="Default">
+      <node ref="J2" pin="15" pinfunction="NC_15" pintype="passive+no_connect"/>
+    </net>
+    <net code="42" name="unconnected-(J2-NC-Pad18)" class="Default">
+      <node ref="J2" pin="18" pinfunction="NC_18" pintype="passive+no_connect"/>
+    </net>
+    <net code="43" name="unconnected-(U1-1V1-PadTP7)" class="Default">
+      <node ref="U1" pin="TP7" pinfunction="1V1_TP7" pintype="passive+no_connect"/>
+    </net>
+    <net code="44" name="unconnected-(U1-3V3_EN-Pad37)" class="Default">
+      <node ref="U1" pin="37" pinfunction="3V3_EN_37" pintype="passive+no_connect"/>
+    </net>
+    <net code="45" name="unconnected-(U1-ADC_REF-Pad35)" class="Default">
+      <node ref="U1" pin="35" pinfunction="ADC_REF_35" pintype="passive+no_connect"/>
+    </net>
+    <net code="46" name="unconnected-(U1-BOOTSEL-PadTP6)" class="Default">
+      <node ref="U1" pin="TP6" pinfunction="BOOTSEL_TP6" pintype="passive+no_connect"/>
+    </net>
+    <net code="47" name="unconnected-(U1-GP0-Pad1)" class="Default">
+      <node ref="U1" pin="1" pinfunction="GP0_1" pintype="passive+no_connect"/>
+    </net>
+    <net code="48" name="unconnected-(U1-GP1-Pad2)" class="Default">
+      <node ref="U1" pin="2" pinfunction="GP1_2" pintype="passive+no_connect"/>
+    </net>
+    <net code="49" name="unconnected-(U1-GP4-Pad6)" class="Default">
+      <node ref="U1" pin="6" pinfunction="GP4_6" pintype="passive+no_connect"/>
+    </net>
+    <net code="50" name="unconnected-(U1-GP5-Pad7)" class="Default">
+      <node ref="U1" pin="7" pinfunction="GP5_7" pintype="passive+no_connect"/>
+    </net>
+    <net code="51" name="unconnected-(U1-GP6-Pad9)" class="Default">
+      <node ref="U1" pin="9" pinfunction="GP6_9" pintype="passive+no_connect"/>
+    </net>
+    <net code="52" name="unconnected-(U1-GP7-Pad10)" class="Default">
+      <node ref="U1" pin="10" pinfunction="GP7_10" pintype="passive+no_connect"/>
+    </net>
+    <net code="53" name="unconnected-(U1-GP8-Pad11)" class="Default">
+      <node ref="U1" pin="11" pinfunction="GP8_11" pintype="passive+no_connect"/>
+    </net>
+    <net code="54" name="unconnected-(U1-GP9-Pad12)" class="Default">
+      <node ref="U1" pin="12" pinfunction="GP9_12" pintype="passive+no_connect"/>
+    </net>
+    <net code="55" name="unconnected-(U1-GP10-Pad14)" class="Default">
+      <node ref="U1" pin="14" pinfunction="GP10_14" pintype="passive+no_connect"/>
+    </net>
+    <net code="56" name="unconnected-(U1-GP11-Pad15)" class="Default">
+      <node ref="U1" pin="15" pinfunction="GP11_15" pintype="passive+no_connect"/>
+    </net>
+    <net code="57" name="unconnected-(U1-GP12-Pad16)" class="Default">
+      <node ref="U1" pin="16" pinfunction="GP12_16" pintype="passive+no_connect"/>
+    </net>
+    <net code="58" name="unconnected-(U1-GP15-Pad20)" class="Default">
+      <node ref="U1" pin="20" pinfunction="GP15_20" pintype="passive+no_connect"/>
+    </net>
+    <net code="59" name="unconnected-(U1-GP27-Pad32)" class="Default">
+      <node ref="U1" pin="32" pinfunction="GP27_32" pintype="passive+no_connect"/>
+    </net>
+    <net code="60" name="unconnected-(U1-GP28-Pad34)" class="Default">
+      <node ref="U1" pin="34" pinfunction="GP28_34" pintype="passive+no_connect"/>
+    </net>
+    <net code="61" name="unconnected-(U1-LED-PadTP5)" class="Default">
+      <node ref="U1" pin="TP5" pinfunction="LED_TP5" pintype="passive+no_connect"/>
+    </net>
+    <net code="62" name="unconnected-(U1-PS-PadTP4)" class="Default">
+      <node ref="U1" pin="TP4" pinfunction="PS_TP4" pintype="passive+no_connect"/>
+    </net>
+    <net code="63" name="unconnected-(U1-VSYS-Pad39)" class="Default">
+      <node ref="U1" pin="39" pinfunction="VSYS_39" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>

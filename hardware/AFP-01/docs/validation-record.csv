@@ -1,0 +1,1 @@
+date_utc,operator,reviewer,gate,trial,board_serial,pcb_rev,pico_stepping,display_revision,firmware_sha256,host_version,cable,fixture,instrument_calibration,ambient_C,condition,probe,measured_value,units,min,max,pass_fail_pending,trace_or_photo,issue_and_retest

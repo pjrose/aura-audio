@@ -1,0 +1,361 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AFP-01 CDC v1",
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "v": {
+          "const": 1
+        },
+        "type": {
+          "const": "hello"
+        },
+        "device": {
+          "enum": [
+            "AFP-01",
+            "M5Stack"
+          ]
+        },
+        "fw": {
+          "type": "string",
+          "maxLength": 32
+        },
+        "boot_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]{1,32}$"
+        },
+        "cap": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "button",
+              "encoder",
+              "oled"
+            ]
+          }
+        }
+      },
+      "required": [
+        "v",
+        "type",
+        "device",
+        "fw",
+        "boot_id",
+        "cap"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "v": {
+          "const": 1
+        },
+        "type": {
+          "const": "welcome"
+        },
+        "session": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]{1,32}$"
+        },
+        "heartbeat_ms": {
+          "type": "integer",
+          "minimum": 100,
+          "maximum": 1000
+        }
+      },
+      "required": [
+        "v",
+        "type",
+        "session",
+        "heartbeat_ms"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "v": {
+          "const": 1
+        },
+        "type": {
+          "const": "state"
+        },
+        "session": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]{1,32}$"
+        },
+        "rev": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2147483647
+        },
+        "volume_db_x10": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": -1200,
+              "maximum": 120
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "muted": {
+          "type": "boolean"
+        },
+        "standby": {
+          "type": "boolean"
+        },
+        "mixer": {
+          "enum": [
+            "online",
+            "offline",
+            "unknown"
+          ]
+        },
+        "earc": {
+          "enum": [
+            "earc",
+            "arc",
+            "disconnected",
+            "negotiating",
+            "unknown"
+          ]
+        },
+        "codec": {
+          "enum": [
+            "PCM",
+            "AC3",
+            "EAC3",
+            "DTS",
+            "TRUEHD",
+            "ATMOS",
+            "UNKNOWN"
+          ]
+        },
+        "channels": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 32
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sample_rate_hz": {
+          "enum": [
+            null,
+            32000,
+            44100,
+            48000,
+            88200,
+            96000,
+            176400,
+            192000
+          ]
+        },
+        "audio_active": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "v",
+        "type",
+        "session",
+        "rev",
+        "volume_db_x10",
+        "muted",
+        "standby",
+        "mixer",
+        "earc",
+        "codec",
+        "channels",
+        "sample_rate_hz",
+        "audio_active"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "v": {
+          "const": 1
+        },
+        "type": {
+          "const": "command"
+        },
+        "session": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]{1,32}$"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 2147483647
+        },
+        "action": {
+          "enum": [
+            "volume_delta"
+          ]
+        },
+        "delta_db_x10": {
+          "enum": [
+            -20,
+            -15,
+            -10,
+            -5,
+            5,
+            10,
+            15,
+            20
+          ]
+        }
+      },
+      "required": [
+        "v",
+        "type",
+        "session",
+        "seq",
+        "action",
+        "delta_db_x10"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "v": {
+          "const": 1
+        },
+        "type": {
+          "const": "command"
+        },
+        "session": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]{1,32}$"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 2147483647
+        },
+        "action": {
+          "enum": [
+            "toggle_mute",
+            "toggle_standby"
+          ]
+        }
+      },
+      "required": [
+        "v",
+        "type",
+        "session",
+        "seq",
+        "action"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "v": {
+          "const": 1
+        },
+        "type": {
+          "const": "ack"
+        },
+        "session": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]{1,32}$"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 2147483647
+        },
+        "result": {
+          "enum": [
+            "applied",
+            "rejected",
+            "unavailable"
+          ]
+        },
+        "rev": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2147483647
+        }
+      },
+      "required": [
+        "v",
+        "type",
+        "session",
+        "seq",
+        "result",
+        "rev"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "v": {
+          "const": 1
+        },
+        "type": {
+          "const": "ping"
+        },
+        "session": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]{1,32}$"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 2147483647
+        }
+      },
+      "required": [
+        "v",
+        "type",
+        "session",
+        "seq"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "v": {
+          "const": 1
+        },
+        "type": {
+          "const": "pong"
+        },
+        "session": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]{1,32}$"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 2147483647
+        }
+      },
+      "required": [
+        "v",
+        "type",
+        "session",
+        "seq"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}

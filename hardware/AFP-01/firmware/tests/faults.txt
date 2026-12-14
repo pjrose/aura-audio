@@ -1,0 +1,14 @@
+2 malformed
+3 oversize
+4 state {"muted":true}
+5 state {"muted":false,"volume_db_x10":-480}
+6 drop
+8 reverse
+10 pause 5
+18 state {"mixer":"offline","volume_db_x10":null}
+22 state {"mixer":"online","volume_db_x10":-400}
+24 disconnect 4
+30 state {"earc":"earc","audio_active":false,"codec":"UNKNOWN","channels":null,"sample_rate_hz":null}
+34 state {"standby":true}
+42 state {"standby":false}
+50 quit

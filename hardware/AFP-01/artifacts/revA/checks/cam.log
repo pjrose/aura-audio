@@ -1,0 +1,86 @@
+D:\aura-audio\.work\venv\Lib\site-packages\gerbonara\excellon.py:576: SyntaxWarning: D:\aura-audio\front-panel\artifacts\revA\fab\AFP-01-PTH.drl:20 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+D:\aura-audio\.work\venv\Lib\site-packages\gerbonara\excellon.py:576: SyntaxWarning: D:\aura-audio\front-panel\artifacts\revA\fab\AFP-01-NPTH.drl:18 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+J2 drawing cross-check 20 pins
+J1 drawing cross-check 17 pins
+U1 drawing cross-check 40 pins
+U1 drawing cross-check 14 pins
+ENC1 drawing cross-check 6 pins
+U2 drawing cross-check 6 pins
+U3 drawing cross-check 6 pins
+U4 drawing cross-check 6 pins
+U5 drawing cross-check 11 pins
+L1 drawing cross-check 2 pins
+JP1 drawing cross-check 2 pins
+SW1 drawing cross-check 4 pins
+SW2 drawing cross-check 4 pins
+D1 drawing cross-check 6 pins
+D2 drawing cross-check 6 pins
+R1 drawing cross-check 2 pins
+R2 drawing cross-check 2 pins
+R3 drawing cross-check 2 pins
+R4 drawing cross-check 2 pins
+R5 drawing cross-check 2 pins
+R6 drawing cross-check 2 pins
+R7 drawing cross-check 2 pins
+R8 drawing cross-check 2 pins
+R9 drawing cross-check 2 pins
+R10 drawing cross-check 2 pins
+R11 drawing cross-check 2 pins
+R12 drawing cross-check 2 pins
+R13 drawing cross-check 2 pins
+R14 drawing cross-check 2 pins
+R15 drawing cross-check 2 pins
+C1 drawing cross-check 2 pins
+C2 drawing cross-check 2 pins
+C3 drawing cross-check 2 pins
+C4 drawing cross-check 2 pins
+C5 drawing cross-check 2 pins
+C6 drawing cross-check 2 pins
+C7 drawing cross-check 2 pins
+C8 drawing cross-check 2 pins
+C9 drawing cross-check 2 pins
+C10 drawing cross-check 2 pins
+C11 drawing cross-check 2 pins
+C12 drawing cross-check 2 pins
+C13 drawing cross-check 2 pins
+C14 drawing cross-check 2 pins
+TP1 drawing cross-check 1 pins
+TP2 drawing cross-check 1 pins
+TP3 drawing cross-check 1 pins
+TP4 drawing cross-check 1 pins
+TP5 drawing cross-check 1 pins
+TP6 drawing cross-check 1 pins
+TP7 drawing cross-check 1 pins
+TP8 drawing cross-check 1 pins
+TP9 drawing cross-check 1 pins
+TP10 drawing cross-check 1 pins
+TP11 drawing cross-check 1 pins
+TP12 drawing cross-check 1 pins
+TP13 drawing cross-check 1 pins
+TP14 drawing cross-check 1 pins
+TP15 drawing cross-check 1 pins
+TP16 drawing cross-check 1 pins
+TP17 drawing cross-check 1 pins
+TP18 drawing cross-check 1 pins
+226 netlist nodes
+B_Cu Positive 224 primitives
+B_Mask Negative 54 primitives
+B_Silkscreen Positive 443 primitives
+Edge_Cuts Profile 4 primitives
+F_Cu Positive 660 primitives
+F_Mask Negative 241 primitives
+F_Paste Positive 171 primitives
+F_Silkscreen Positive 2827 primitives
+In1_Cu Positive 177 primitives
+In2_Cu Positive 177 primitives
+tool diameters Counter({0.3: 138, 1.04: 20, 1.2: 8, 0.7: 6, 0.6: 4})
+PTH drill 176 primitives
+tool diameters Counter({3.4: 6, 1.8: 4, 2.4: 4, 0.65: 2})
+NPTH drill 16 primitives
+40 stencil apertures, TP1-3, shell, EP, no jumper paste or via drill in paste
+In1_Cu projected copper before drilling 96.96%
+In2_Cu projected copper before drilling 96.96%
+USB nominal return samples solid on both planes
+SMT 38 placements

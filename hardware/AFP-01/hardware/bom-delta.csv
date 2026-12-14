@@ -1,0 +1,19 @@
+refs,qty_per_board,state,manufacturer,MPN,value,package,source_or_distributor_lookup
+J1,1,BUY,GCT,USB4105-GF-A,USB4105-GF-A,USB4105,https://www.digikey.com/en/products/detail/gct/USB4105-GF-A/11198441
+D1 D2,2,BUY,ST,USBLC6-2SC6,USBLC6-2SC6,SC6,https://www.digikey.com/en/products/detail/stmicroelectronics/USBLC6-2SC6/1040559
+U4,1,BUY,TI,TPS22918DBVR,TPS22918DBVR,DBV,https://www.digikey.com/en/products/detail/texas-instruments/TPS22918DBVR/5994601
+U5,1,BUY,TI,TPS63030DSKR,TPS63030DSKR,DSK,https://www.digikey.com/en/products/detail/texas-instruments/TPS63030DSKR/1972182
+L1,1,BUY,Bourns,SRP4020TA-1R5M,1.5uH,SRP4020,https://www.digikey.com/en/products/detail/bourns-inc/SRP4020TA-1R5M/4901003
+SW2,1,DNP,Omron,B3F-4055,B3F-4055,B3F,https://www.digikey.com/en/products/detail/aratas-formerly-omron-components/B3F-4055/31799
+R1 R2,2,BUY,Vishay,CRCW06035K10FKEA,5k1,R0603,https://www.digikey.com/en/products/detail/vishay-dale/CRCW06035K10FKEA/1174748
+R3 R4 R5 R13,4,BUY,Vishay,CRCW06032K20FKEA,2k2,R0603,https://www.digikey.com/en/products/detail/vishay-dale/CRCW06032K20FKEA/1174704
+R6,1,BUY,Vishay,TNPW0603180KBEEA,180k,R0603,https://www.digikey.com/en/products/detail/vishay-dale/TNPW0603180KBEEA/7354956
+R7,1,BUY,Vishay,TNPW060320K0BEEA,20k,R0603,https://www.digikey.com/en/products/detail/vishay-dale/TNPW060320K0BEEA/1857070
+R8 R9,2,BUY,Vishay,CRCW0603100KFKEA,100k,R0603,https://www.digikey.com/en/products/detail/vishay-dale/CRCW0603100KFKEA/1180038
+R10 R11,2,BUY,Vishay,CRCW060333R0FKEA,33R,R0603,https://www.digikey.com/en/products/detail/vishay-dale/CRCW060333R0FKEA/1179638
+R12 R14 R15,3,BUY,Vishay,CRCW06034K70FKEA,4k7,R0603,https://www.digikey.com/en/products/detail/vishay-dale/CRCW06034K70FKEA/1174744
+C1 C2 C9 C12,4,BUY,Murata,GRM188R71H104KA93D,100n,C0603,https://www.digikey.com/en/products/detail/murata-electronics/GRM188R71H104KA93D/587143
+C3 C4 C6 C13 C14,5,BUY,Murata,GRM21BR71C225KA12L,2u2,C0805,https://www.digikey.com/en/products/detail/murata-electronics/GRM21BR71C225KA12L/965948
+C5 C7,2,BUY,Murata,GRM1885C1H222JA01D,2n2,C0603,https://www.digikey.com/en/products/detail/murata-electronics/GRM1885C1H222JA01D/586951
+C8 C10 C11,3,BUY,Murata,GRM31CR71C106KA12L,10u,C1206,https://www.digikey.com/en/products/detail/murata-electronics/GRM31CR71C106KA12L/5027610
+KNOB1_ALT,1,OPTION,Kilo,OESL-90-3-5,31.75 skirt,shaft,https://www.digikey.com/en/products/detail/kilo-international/OESL-90-3-5/710773

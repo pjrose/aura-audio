@@ -1,0 +1,14 @@
+41 populated component models correlated with positions, SW2 omitted
+U1 D1 1.8628 mm
+U1 ENC1 1.9362 mm
+R9 ENC1 1.9862 mm
+R8 ENC1 1.9862 mm
+U5 R6 0.7 mm
+U2 ENC1 1.9862 mm
+All 820 component pairs screened, smallest clearance (0.7000000000000028, 'U5', 'R6')
+FR4 overlap ENC1 0.0 mm3
+FR4 overlap SW1 0.0 mm3
+FR4 overlap J2 0.0 mm3
+FR4 overlap J1 0.0 mm3
+FR4 overlap U1 0 mm3
+No component overlap flagged in the screened geometry.
