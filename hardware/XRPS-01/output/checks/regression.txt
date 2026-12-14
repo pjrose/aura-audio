@@ -1,0 +1,8 @@
+122 terminals on 39 symbols match review vectors including all 19 OEM harness pins.
+86 implemented pads agree with XML. No tracks, vias, mounting drills or fills.
+ERC 0. DRC geometry 0. BLOCKED by 55 unconnected items and 36 missing pins in six holds. No DRC exclusions.
+Priced subtotals, populated MPNs and power balance checked. Incomplete BOM.
+STEP 150.0 x 80.0 mm. Z -4.00 to 18.09 mm in export coordinates. All 35 modeled leads align with pads.
+top render 2384 x 1432 pixels.
+bottom render 2384 x 1432 pixels.
+P1 digital regression only. NOT FOR FABRICATION. Physical fit, waveform, temperature, safety and human review pending.

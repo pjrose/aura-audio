@@ -1,0 +1,35 @@
+# XR18 mounting survey  /  P1
+
+**Estimates for space planning only.** Two patterns explain the apparent discrepancy. Page 45 of the [XR18 service manual](https://www.musictribeparts.com/pdf/behringer/XR18.pdf#page=21) shows the PCB above a bracket and insulating film. Page 46 shows the bracketed unit attaching to the chassis. The [RSD Issue 2 photograph](https://www.rsdsound.co.uk/product/behringer-xr18-power-supply-pcb-upgrade-replacement/) is consistent with a larger PCB using the latter pattern directly. This does not prove fit, orientation or bonding on the owner's unit.
+
+## Results in millimeters
+
+View from components with AC left, origin at the extended left and lower outline edges, +X right and +Y up. Each board has its own origin. Letters are local survey marks. They have no established correspondence to schematic M1–M4.
+
+| Mark | OEM PCB, p. 45 | Spare photo scaled to p. 45 | RSD PCB, photo + p. 46 | Chassis lug relative to lower A, p. 46 |
+|---|---:|---:|---:|---:|
+| Width × height | 149.8 × 79.9 | scale imposed | 180.1 × 98.4 | — |
+| A | 4.4, 4.5 | 5.6, 4.8 | 54.8, 4.8 | 0, 0 |
+| B | 144.0, 4.6 | 144.6, 4.6 | 124.8, 4.7 | 70.0, 0.0 |
+| C | 144.0, 75.4 | 144.3, 75.4 | 4.8, 63.9 | −49.5, 59.1 |
+| D | 4.5, 75.4 inferred | 5.1, 75.5 | 171.1, 87.3 | 116.7, 82.4 |
+
+The main OEM spans are **139.5 horizontal and 70.9 vertical**. The 70.0 lower pair belongs to the chassis. The OEM positions relative to a board edge are less secure than the spans. The manual and spare picture differ by up to 1.2 in X. The tab at upper left in the chassis pattern is below the one at upper right. Do not mirror or rectangularize it.
+
+## Reproduction and limits
+
+1. Use the native 3508 × 2479 images in the service PDF, zero-based pages 20 and 21. All raw pixel picks, matrices and perturbations are in [survey.py](tools/survey.py). Printed page numbers differ from PDF indices. Pixel origin is top left. On p. 45 solve the four top-edge lines using intercepts of v ± u/√3. Invert the isometric basis with columns (1/√2, ±1/√6) times 3508/840 pixels/mm. The title says A3 1:1. The embedded view behaves like half-scale on that raster, inferred by comparison with p. 46. Blindly using the title would halve the dimensions. The enclosing frames have different widths. The three visible openings locate A, B and C. D = A + C − B gives an image X near 1692 px under the rear screw guide. There is no observed p. 45 center there.
+2. On p. 46 use the detached bracket's pierced tabs, account for the change of viewpoint and solve an orthographic camera from the three axis directions and A3 1:2 scale. The 4.5 × 1.5 inch label provides a scale check of about 440 × 70 pixels against 442 × 70 predicted. The separate p. 45 bracket tabs at B and D relative to A give (69.91, 0.12) and (116.29, 82.33). Largest per-axis difference from p. 46 is 0.40. The views share design data, so common drawing errors remain possible.
+3. Use the [original JPEG](https://www.rsdsound.co.uk/wp-content/uploads/2025/05/Behringer-XR18-Power-Supply-PCB-upgrade-replacement.jpg) at 2561 × 1184. The supplied WebP shows the same view. Project extended board corners to the unit square and transform PCB ring centers. C and D are partly obscured. Calibrate only B−A in X and D−A in Y using p. 46. Held-out C differs by (−0.51, −0.06), D by −0.31 in X and B by −0.14 in Y. Connector spans project to 21.97 and 24.23 against 11 × 2.00 and 6 × 3.96. Contact height and uncertain end picks weaken those checks.
+4. A second fit ignores the bracket and connectors. It fits a pinhole camera, one radial coefficient, four free module positions and the envelope to the perimeter and four raised top faces using nominal drawings. It gives 181.8 × 103.4, lower X span 70.7, D−A height 86.4 and a residual of 1.37 pixels RMS per coordinate. The roughly **4 mm** shift in the latter distance matters more than the small held-out residuals. Unknown lens, occlusion, package rounding, tilt, seating and assumed common geometry limit single-view reconstruction.
+5. The [Klinkers spare photograph](https://www.klinkerselectronics.be/shop/cp10-00346-000-behringer-xr18-psu-2080) is associated with Q05-BI806-00101. Rotate 480 × 640 counterclockwise, fit four perimeter corners and use the p. 45 envelope. All four openings are visible. The resulting A–B and A–D projections are 139.0 and 70.7. This checks shape independently of the RSD board but shares the assumed OEM scale. At about 7–8 pixels across, the equivalent dark-area diameter varies from 2.8 to 3.8 with lighting and threshold. This is consistent with M3 hardware. **Finished bore, plating, slots, land and washer sizes remain unknown.** The separate terminal fastener on p. 46 must not be included in the four tabs.
+
+[CSV](mechanical/photo_estimates.csv) retains extra digits for checking calculations. The 2.5 and 97.5 percentiles cover 3,000 seeded perturbations of pixels, angles and scale, conditional on this model. They exclude systematic errors, revision differences and manufacturing variation. They are neither confidence bounds on the unit nor drilling tolerances. [Residuals](mechanical/residuals.json) include the independent fits. The A4 comparison sheets have a 50 mm check bar. Plot at 100% for scale comparison only.
+
+## CAD and physical gate
+
+P1 studies a 150 × 80 × 1.6 PCB retaining the stock bracket. The circles and 6.25 mm radius copper reservations are arbitrary survey graphics and work space. There are no mounting drills. KiCad coordinates are (65 + X, 130 − Y). The STEP omits the bracket, film, shields, harnesses, fasteners, holds and cooling hardware. It cannot establish fit or insulation. Leads extend below the board. The parts list gives a nominal 1.5 mm aluminum bracket and 0.5 mm steel cover, insufficient for a stack-up. Preserve the protective film, cover, original bond hardware and common-mode shield pending review.
+
+**Keep the mixer closed.** A matching loose assembly with bracket, or a service shop's orthogonal photographs with an in-plane scale on two axes and known revision, can narrow this first. A photo of an isolated bare board cannot determine chassis clearance. No parts need to be bought for this study.
+
+At a future service opportunity a qualified technician should use [the blank worksheet](mechanical_measurements.csv) on isolated hardware after confirming no stored energy, recording uncertainty and photographs of both faces. Measure outline, thickness, corner details, each center from common edges, hole diameter, plating, contact domain and diagonals. For equal round holes subtract one diameter from the outside span. Record standoff height and offset, under-board space, screw/washer envelope, insulation and PE points, bosses, cover ribs, adjacent boards, shield, connector pin 1 and orientation, latch access, insertion and cable sweep. Verify a dimensioned inert fit sample and worst-case tolerance stack against the actual revision before freezing CAD. No owner opening or live measurements are requested.

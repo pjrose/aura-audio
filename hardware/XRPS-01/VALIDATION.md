@@ -1,0 +1,23 @@
+# Validation and release plan
+
+The following are test requirements, not test results. Use competent personnel and appropriate safety-rated equipment. Prototype is not for unattended household use until signed off. Never attach an earth-referenced oscilloscope ground to a live primary; do not perform live-mains measurements without suitable qualified procedures and isolation/differential instrumentation. An isolation transformer alone does not make a circuit safe.
+
+## Pre-design baseline (G1)
+Record serial and OEM revision, measured harness mapping, mechanical envelope, rail voltages and their exact reference nodes. Obtain current profiles with suitable protected fixtures, using a qualified technician for any powered mains access: idle, USB 18-channel playback, all analog channels, networking, maximum intended output loading, phantom transitions and allowed worst-case phantom operation. Record startup transients, ripple/noise spectra, temperature after thermal equilibrium and mixer output noise/THD+N under identical gain/routing. Record sample rates and fixture details. Do not infer available rail current from PSU AC input rating.
+
+## Design verification (G2–G5)
+- Full load budget and simultaneous worst case with margin; account for inrush, converter and connector ratings, ambient and enclosure derating.
+- FMEA: missing or reversed harness, loss of a rail, cross-regulation, shorts/overloads, stalled converter, brownouts, startup ordering, hot components, ground faults, insulation failure and loss of protective earth. Review phantom shutdown and discharge. Include mitigation and pass evidence.
+- Independent connector/orientation, schematic and layout review, ERC and DRC; review physical clearances and mechanical fit. All critical warnings resolved, not waived to obtain a clean report.
+- Determine relevant safety and EMC standards with qualified reviewer. Document safety module certificates, isolation/earthing strategy, system-level compliance test plan. No claims of compliance from module ratings alone.
+
+## Bench prototype (G6, no mixer attached)
+Use fused/current-limited sources and dummy loads suitable for the design, a protected fixture and qualified safety procedures. First inspect workmanship and compare netlist, polarity, grounding, resistance and insulation against approved design. Have qualified person perform required electrical safety tests including protective earth continuity, leakage/touch current, dielectric withstand and abnormal fault behavior as applicable. Exact test voltages and limits depend on the approved insulation scheme and standards; do not invent or indiscriminately apply hipot values to modules.
+
+Verify each rail with respect to its approved reference across min/nominal/max input and loads. Test asymmetric ±15 V loading, +5/+7 load changes, phantom inrush and simultaneous loads, startup/shutdown sequences, ripple and noise, transient excursions, power cycling, overload/recovery and thermal equilibrium. Do not exceed manufacturer ratings. Establish voltage windows from downstream component limits and OEM baseline before tests; provisional design targets ±3% DC on +5/+7, ±5% on ±15, P48 within its applicable spec, all subject to stricter confirmed requirements. No unapproved overvoltage or unsafe cross-domain current. No unexplained oscillations. Measure all data, compare against approved limits and sign off before connecting XR18.
+
+## Integration (G7)
+With power disconnected, verify connectors, orientation, physical fit, earth and insulation; have qualified person check assembly. Test first with controlled supervision and audio amplifiers disconnected/muted. Verify all functions, then compare balanced line-output noise, distortion, frequency response, channel crosstalk, analog phantom performance and USB 18-channel audio against baseline with same fixtures/settings. No audible pops, hum or measurable material degradation. Set quantitative noise/distortion limits from baseline and measurement uncertainty before release. Perform 72-hour thermal/functional run under representative loads, at least 100 controlled power cycles with no failures, and extended 30-day household trial only after safety and bench signoff. Investigate any recovery, thermal excursions or dropouts. Record results and retain original PSU as rollback.
+
+## Release
+Record dates, tester, instrumentation, calibration status, hardware rev, firmware/mixer settings, pass criteria, actual measured values and raw files. Include qualified safety review, physical owner sign-off and final risk register. Never mark tests passed on simulation alone. No release when current budget, pinout, mounting, insulation or safety review remains open.

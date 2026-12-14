@@ -1,0 +1,8 @@
+Rs_mohm,trip_min_A,nominal_A,trip_max_A,supports_stress,below_source_rating,shunt_W
+10,3.9604,5.0,6.0606,True,False,0.1096
+11,3.6004,4.5455,5.5096,True,False,0.1205
+12,3.3003,4.1667,5.0505,False,False,0.1315
+13,3.0465,3.8462,4.662,False,False,0.1424
+15,2.6403,3.3333,4.0404,False,False,0.1643
+16.2,2.4447,3.0864,3.7411,False,True,0.1775
+18,2.2002,2.7778,3.367,False,True,0.1972

@@ -1,0 +1,10 @@
+# Owner reference only
+references/aftermarket_issue2_user_photo.webp
+references/*.pdf
+hardware/*.kicad_prl
+hardware/*-backups/
+*.lck
+*.kicad_sch~
+*.kicad_pcb~
+__pycache__/
+*.pyc

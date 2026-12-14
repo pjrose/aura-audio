@@ -1,0 +1,23 @@
+connector,pin,schematic_net,physical_verified,notes,domain,board_side,mating_face,observed_owner_color,allocated_A,pin1_evidence
+X2,1,+15V,NO,Board-in possible. DO NOT CUT. Verify pin 4 = D and 5 = C.,C,TBD,TBD,unobserved,TBD,Parts p27 red 1. RSD X2 red end.
+X2,2,+5V,NO,Board-in possible. DO NOT CUT. Verify pin 4 = D and 5 = C.,D,TBD,TBD,unobserved,TBD,Parts p27 red 1. RSD X2 red end.
+X2,3,+5V,NO,Board-in possible. DO NOT CUT. Verify pin 4 = D and 5 = C.,D,TBD,TBD,unobserved,TBD,Parts p27 red 1. RSD X2 red end.
+X2,4,RET_D,NO,Board-in possible. DO NOT CUT. Verify pin 4 = D and 5 = C.,D,TBD,TBD,unobserved,TBD,Parts p27 red 1. RSD X2 red end.
+X2,5,RET_C,NO,Board-in possible. DO NOT CUT. Verify pin 4 = D and 5 = C.,C,TBD,TBD,unobserved,TBD,Parts p27 red 1. RSD X2 red end.
+X2,6,-15V,NO,Board-in possible. DO NOT CUT. Verify pin 4 = D and 5 = C.,C,TBD,TBD,unobserved,TBD,Parts p27 red 1. RSD X2 red end.
+X2,7,+48V,NO,Board-in possible. DO NOT CUT. Verify pin 4 = D and 5 = C.,C,TBD,TBD,unobserved,TBD,Parts p27 red 1. RSD X2 red end.
+X3,1,+48V,NO,"Check contact ordering, key and return continuity at ADC.",C,TBD,TBD,unobserved,TBD,p27 ADC cable red 1. Verify PSU end.
+X3,2,RET_C,NO,"Check contact ordering, key and return continuity at ADC.",C,TBD,TBD,unobserved,TBD,p27 ADC cable red 1. Verify PSU end.
+X3,3,+15V,NO,"Check contact ordering, key and return continuity at ADC.",C,TBD,TBD,unobserved,TBD,p27 ADC cable red 1. Verify PSU end.
+X3,4,RET_C,NO,"Check contact ordering, key and return continuity at ADC.",C,TBD,TBD,unobserved,TBD,p27 ADC cable red 1. Verify PSU end.
+X3,5,-15V,NO,"Check contact ordering, key and return continuity at ADC.",C,TBD,TBD,unobserved,TBD,p27 ADC cable red 1. Verify PSU end.
+X3,6,RET_C,NO,"Check contact ordering, key and return continuity at ADC.",C,TBD,TBD,unobserved,TBD,p27 ADC cable red 1. Verify PSU end.
+X3,7,+7V,NO,"Check contact ordering, key and return continuity at ADC.",C,TBD,TBD,unobserved,TBD,p27 ADC cable red 1. Verify PSU end.
+X3,8,+7V,NO,"Check contact ordering, key and return continuity at ADC.",C,TBD,TBD,unobserved,TBD,p27 ADC cable red 1. Verify PSU end.
+X3,9,RET_D,NO,"Check contact ordering, key and return continuity at ADC.",D,TBD,TBD,unobserved,TBD,p27 ADC cable red 1. Verify PSU end.
+X3,10,+5V,NO,"Check contact ordering, key and return continuity at ADC.",D,TBD,TBD,unobserved,TBD,p27 ADC cable red 1. Verify PSU end.
+X3,11,+5V,NO,"Check contact ordering, key and return continuity at ADC.",D,TBD,TBD,unobserved,TBD,p27 ADC cable red 1. Verify PSU end.
+X3,12,RET_D,NO,"Check contact ordering, key and return continuity at ADC.",D,TBD,TBD,unobserved,TBD,p27 ADC cable red 1. Verify PSU end.
+X4,1,L/N TBD,NO,OEM only. L/N position unknown. PE separate.,primary,TBD,TBD,unobserved,TBD,Unknown
+X4,2,NO CONTACT,NO,OEM only. L/N position unknown. PE separate.,primary,TBD,TBD,unobserved,TBD,Unknown
+X4,3,L/N TBD,NO,OEM only. L/N position unknown. PE separate.,primary,TBD,TBD,unobserved,TBD,Unknown

@@ -1,0 +1,4 @@
+(sym_lib_table
+ (version 7)
+ (lib (name "XRPS")(type "KiCad")(uri "${KIPRJMOD}/libraries/XRPS.kicad_sym")(options "")(descr "XRPS study"))
+)

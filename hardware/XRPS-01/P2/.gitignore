@@ -1,0 +1,4 @@
+hardware/*.kicad_prl
+hardware/*-backups/
+hardware/*.lck
+tools/__pycache__/

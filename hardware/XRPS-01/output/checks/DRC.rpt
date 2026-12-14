@@ -1,0 +1,346 @@
+** Drc report for XRPS-01.kicad_pcb **
+** Created on 2026-12-13T22:17:04 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 0 DRC violations **
+
+** Found 55 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(129.7000 mm, 90.3000 mm): PTH pad 2 [/AUX12] of U6
+    @(134.1600 mm, 81.1600 mm): PTH pad 3 [/AUX12] of U2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(138.9500 mm, 72.0000 mm): Pad 1 [/AUX12] of C3 on F.Cu
+    @(138.9500 mm, 66.0000 mm): Pad 1 [/AUX12] of C2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(138.9500 mm, 72.0000 mm): Pad 1 [/AUX12] of C3 on F.Cu
+    @(134.1600 mm, 81.1600 mm): PTH pad 3 [/AUX12] of U2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(86.8400 mm, 112.5400 mm): PTH pad 1 [/BUS24] of U3
+    @(121.8400 mm, 112.5400 mm): PTH pad 1 [/BUS24] of U4
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(121.8400 mm, 112.5400 mm): PTH pad 1 [/BUS24] of U4
+    @(156.8400 mm, 112.5400 mm): PTH pad 1 [/BUS24] of U5
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(152.8400 mm, 73.5400 mm): PTH pad 1 [/BUS24] of U1
+    @(113.8400 mm, 73.5400 mm): PTH pad 1 [/BUS24] of U2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(156.8400 mm, 112.5400 mm): PTH pad 1 [/BUS24] of U5
+    @(152.8400 mm, 73.5400 mm): PTH pad 1 [/BUS24] of U1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(86.8400 mm, 107.4600 mm): PTH pad 2 [/BUS_RTN] of U3
+    @(121.8400 mm, 107.4600 mm): PTH pad 2 [/BUS_RTN] of U4
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(121.8400 mm, 107.4600 mm): PTH pad 2 [/BUS_RTN] of U4
+    @(156.8400 mm, 107.4600 mm): PTH pad 2 [/BUS_RTN] of U5
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(152.8400 mm, 68.4600 mm): PTH pad 2 [/BUS_RTN] of U1
+    @(113.8400 mm, 68.4600 mm): PTH pad 2 [/BUS_RTN] of U2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(156.8400 mm, 107.4600 mm): PTH pad 2 [/BUS_RTN] of U5
+    @(152.8400 mm, 68.4600 mm): PTH pad 2 [/BUS_RTN] of U1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(181.0000 mm, 90.0000 mm): Pad 2 [/MID24] of D4 on F.Cu
+    @(158.1500 mm, 92.2860 mm): Pad 3 [/MID24] of D3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(181.8500 mm, 105.0000 mm): Pad 1 [/MID24] of C9 on F.Cu
+    @(184.9500 mm, 99.0000 mm): Pad 2 [/MID24] of C8 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(181.8500 mm, 105.0000 mm): Pad 1 [/MID24] of C9 on F.Cu
+    @(177.1600 mm, 110.0000 mm): PTH pad 4 [/MID24] of U5
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(181.8500 mm, 117.0000 mm): Pad 1 [/MID24] of R7 on F.Cu
+    @(184.9500 mm, 112.0000 mm): Pad 2 [/MID24] of R6 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(184.9500 mm, 99.0000 mm): Pad 2 [/MID24] of C8 on F.Cu
+    @(181.0000 mm, 90.0000 mm): Pad 2 [/MID24] of D4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(184.9500 mm, 112.0000 mm): Pad 2 [/MID24] of R6 on F.Cu
+    @(181.8500 mm, 105.0000 mm): Pad 1 [/MID24] of C9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(173.1600 mm, 81.1600 mm): PTH pad 3 [/RAW5] of U1
+    @(178.4500 mm, 75.0000 mm): Pad 1 [/RAW5] of R2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(178.4500 mm, 75.0000 mm): Pad 1 [/RAW5] of R2 on F.Cu
+    @(177.9500 mm, 68.0000 mm): Pad 1 [/RAW5] of C1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(126.3000 mm, 90.3000 mm): PTH pad 4 [/RAW7] of U6
+    @(135.4500 mm, 92.0000 mm): Pad 1 [/RAW7] of R3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(177.1600 mm, 120.1600 mm): PTH pad 3 [/RAWH] of U5
+    @(181.8500 mm, 112.0000 mm): Pad 1 [/RAWH] of R6 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(181.8500 mm, 99.0000 mm): Pad 1 [/RAWH] of C8 on F.Cu
+    @(166.0000 mm, 90.0000 mm): Pad 2 [/RAWH] of D3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(181.8500 mm, 112.0000 mm): Pad 1 [/RAWH] of R6 on F.Cu
+    @(181.8500 mm, 99.0000 mm): Pad 1 [/RAWH] of C8 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(142.1500 mm, 92.2860 mm): Pad 3 [/RAWN] of D2 on F.Cu
+    @(142.1600 mm, 99.8400 mm): PTH pad 5 [/RAWN] of U4
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(147.4500 mm, 117.0000 mm): Pad 1 [/RAWN] of R5 on F.Cu
+    @(150.5500 mm, 111.0000 mm): Pad 2 [/RAWN] of C7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(150.5500 mm, 105.0000 mm): Pad 2 [/RAWN] of C6 on F.Cu
+    @(142.1600 mm, 99.8400 mm): PTH pad 5 [/RAWN] of U4
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(150.5500 mm, 111.0000 mm): Pad 2 [/RAWN] of C7 on F.Cu
+    @(150.5500 mm, 105.0000 mm): Pad 2 [/RAWN] of C6 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(107.1600 mm, 120.1600 mm): PTH pad 3 [/RAWP] of U3
+    @(113.4500 mm, 117.0000 mm): Pad 1 [/RAWP] of R4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(112.4500 mm, 105.0000 mm): Pad 1 [/RAWP] of C4 on F.Cu
+    @(107.0000 mm, 90.0000 mm): Pad 2 [/RAWP] of D1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(112.4500 mm, 111.0000 mm): Pad 1 [/RAWP] of C5 on F.Cu
+    @(112.4500 mm, 105.0000 mm): Pad 1 [/RAWP] of C4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(113.4500 mm, 117.0000 mm): Pad 1 [/RAWP] of R4 on F.Cu
+    @(112.4500 mm, 111.0000 mm): Pad 1 [/RAWP] of C5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(107.1600 mm, 99.8400 mm): PTH pad 5 [/RET_C] of U3
+    @(115.5500 mm, 105.0000 mm): Pad 2 [/RET_C] of C4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(107.1600 mm, 99.8400 mm): PTH pad 5 [/RET_C] of U3
+    @(99.1500 mm, 92.2860 mm): Pad 3 [/RET_C] of D1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(115.5500 mm, 105.0000 mm): Pad 2 [/RET_C] of C4 on F.Cu
+    @(115.5500 mm, 111.0000 mm): Pad 2 [/RET_C] of C5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(115.5500 mm, 105.0000 mm): Pad 2 [/RET_C] of C4 on F.Cu
+    @(120.0000 mm, 91.0000 mm): Pad 2 [/RET_C] of R1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(115.5500 mm, 111.0000 mm): Pad 2 [/RET_C] of C5 on F.Cu
+    @(116.5500 mm, 117.0000 mm): Pad 2 [/RET_C] of R4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(120.0000 mm, 91.0000 mm): Pad 2 [/RET_C] of R1 on F.Cu
+    @(128.0000 mm, 90.3000 mm): PTH pad 3 [/RET_C] of U6
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(128.0000 mm, 90.3000 mm): PTH pad 3 [/RET_C] of U6
+    @(138.5500 mm, 92.0000 mm): Pad 2 [/RET_C] of R3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(142.0500 mm, 66.0000 mm): Pad 2 [/RET_C] of C2 on F.Cu
+    @(142.0500 mm, 72.0000 mm): Pad 2 [/RET_C] of C3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(142.0500 mm, 66.0000 mm): Pad 2 [/RET_C] of C2 on F.Cu
+    @(134.1600 mm, 60.8400 mm): PTH pad 5 [/RET_C] of U2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(142.0500 mm, 72.0000 mm): Pad 2 [/RET_C] of C3 on F.Cu
+    @(150.0000 mm, 90.0000 mm): Pad 2 [/RET_C] of D2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(147.4500 mm, 105.0000 mm): Pad 1 [/RET_C] of C6 on F.Cu
+    @(147.4500 mm, 111.0000 mm): Pad 1 [/RET_C] of C7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(147.4500 mm, 111.0000 mm): Pad 1 [/RET_C] of C7 on F.Cu
+    @(150.5500 mm, 117.0000 mm): Pad 2 [/RET_C] of R5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(150.0000 mm, 90.0000 mm): Pad 2 [/RET_C] of D2 on F.Cu
+    @(138.5500 mm, 92.0000 mm): Pad 2 [/RET_C] of R3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(150.0000 mm, 90.0000 mm): Pad 2 [/RET_C] of D2 on F.Cu
+    @(147.4500 mm, 105.0000 mm): Pad 1 [/RET_C] of C6 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(150.0000 mm, 90.0000 mm): Pad 2 [/RET_C] of D2 on F.Cu
+    @(173.1500 mm, 92.2860 mm): Pad 3 [/RET_C] of D4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(150.5500 mm, 117.0000 mm): Pad 2 [/RET_C] of R5 on F.Cu
+    @(142.1600 mm, 120.1600 mm): PTH pad 3 [/RET_C] of U4
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(177.1600 mm, 99.8400 mm): PTH pad 5 [/RET_C] of U5
+    @(173.1500 mm, 92.2860 mm): Pad 3 [/RET_C] of D4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(177.1600 mm, 99.8400 mm): PTH pad 5 [/RET_C] of U5
+    @(184.9500 mm, 105.0000 mm): Pad 2 [/RET_C] of C9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(183.0000 mm, 84.0000 mm): Pad 1 [/RET_C] of TP3 on F.Cu
+    @(173.1500 mm, 92.2860 mm): Pad 3 [/RET_C] of D4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(184.9500 mm, 117.0000 mm): Pad 2 [/RET_C] of R7 on F.Cu
+    @(184.9500 mm, 105.0000 mm): Pad 2 [/RET_C] of C9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(181.0500 mm, 68.0000 mm): Pad 2 [/RET_D] of C1 on F.Cu
+    @(173.1600 mm, 60.8400 mm): PTH pad 5 [/RET_D] of U1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(181.0500 mm, 68.0000 mm): Pad 2 [/RET_D] of C1 on F.Cu
+    @(188.0000 mm, 57.0000 mm): Pad 1 [/RET_D] of TP1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(181.5500 mm, 75.0000 mm): Pad 2 [/RET_D] of R2 on F.Cu
+    @(181.0500 mm, 68.0000 mm): Pad 2 [/RET_D] of C1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(118.0000 mm, 91.0000 mm): Pad 1 [/SET7] of R1 on F.Cu
+    @(124.6000 mm, 90.3000 mm): PTH pad 5 [/SET7] of U6
+
+** Found 36 Footprint errors **
+[net_conflict]: No pad found for pin 3 (/BUS24) in schematic
+    Local override; warning
+    @(79.0000 mm, 69.0000 mm): Footprint A1
+[net_conflict]: No pad found for pin 2 (/BUS_RTN) in schematic
+    Local override; warning
+    @(79.0000 mm, 69.0000 mm): Footprint A1
+[net_conflict]: No pad found for pin 1 (/JACK_P) in schematic
+    Local override; warning
+    @(79.0000 mm, 69.0000 mm): Footprint A1
+[net_conflict]: No pad found for pin 3 (/+5V) in schematic
+    Local override; warning
+    @(191.0000 mm, 69.0000 mm): Footprint A2
+[net_conflict]: No pad found for pin 1 (/RAW5) in schematic
+    Local override; warning
+    @(191.0000 mm, 69.0000 mm): Footprint A2
+[net_conflict]: No pad found for pin 2 (/RET_D) in schematic
+    Local override; warning
+    @(191.0000 mm, 69.0000 mm): Footprint A2
+[net_conflict]: No pad found for pin 6 (/+7V) in schematic
+    Local override; warning
+    @(193.0000 mm, 102.0000 mm): Footprint A3
+[net_conflict]: No pad found for pin 7 (/+15V) in schematic
+    Local override; warning
+    @(193.0000 mm, 102.0000 mm): Footprint A3
+[net_conflict]: No pad found for pin 9 (/+48V) in schematic
+    Local override; warning
+    @(193.0000 mm, 102.0000 mm): Footprint A3
+[net_conflict]: No pad found for pin 8 (/-15V) in schematic
+    Local override; warning
+    @(193.0000 mm, 102.0000 mm): Footprint A3
+[net_conflict]: No pad found for pin 1 (/RAW7) in schematic
+    Local override; warning
+    @(193.0000 mm, 102.0000 mm): Footprint A3
+[net_conflict]: No pad found for pin 4 (/RAWH) in schematic
+    Local override; warning
+    @(193.0000 mm, 102.0000 mm): Footprint A3
+[net_conflict]: No pad found for pin 3 (/RAWN) in schematic
+    Local override; warning
+    @(193.0000 mm, 102.0000 mm): Footprint A3
+[net_conflict]: No pad found for pin 2 (/RAWP) in schematic
+    Local override; warning
+    @(193.0000 mm, 102.0000 mm): Footprint A3
+[net_conflict]: No pad found for pin 5 (/RET_C) in schematic
+    Local override; warning
+    @(193.0000 mm, 102.0000 mm): Footprint A3
+[net_conflict]: No pad found for pin 2 (/BUS_RTN) in schematic
+    Local override; warning
+    @(76.0000 mm, 92.0000 mm): Footprint J1
+[net_conflict]: No pad found for pin 1 (/JACK_P) in schematic
+    Local override; warning
+    @(76.0000 mm, 92.0000 mm): Footprint J1
+[net_conflict]: No pad found for pin 2 (/+5V) in schematic
+    Local override; warning
+    @(206.0000 mm, 105.0000 mm): Footprint X2
+[net_conflict]: No pad found for pin 3 (/+5V) in schematic
+    Local override; warning
+    @(206.0000 mm, 105.0000 mm): Footprint X2
+[net_conflict]: No pad found for pin 1 (/+15V) in schematic
+    Local override; warning
+    @(206.0000 mm, 105.0000 mm): Footprint X2
+[net_conflict]: No pad found for pin 7 (/+48V) in schematic
+    Local override; warning
+    @(206.0000 mm, 105.0000 mm): Footprint X2
+[net_conflict]: No pad found for pin 6 (/-15V) in schematic
+    Local override; warning
+    @(206.0000 mm, 105.0000 mm): Footprint X2
+[net_conflict]: No pad found for pin 5 (/RET_C) in schematic
+    Local override; warning
+    @(206.0000 mm, 105.0000 mm): Footprint X2
+[net_conflict]: No pad found for pin 4 (/RET_D) in schematic
+    Local override; warning
+    @(206.0000 mm, 105.0000 mm): Footprint X2
+[net_conflict]: No pad found for pin 10 (/+5V) in schematic
+    Local override; warning
+    @(206.0000 mm, 75.0000 mm): Footprint X3
+[net_conflict]: No pad found for pin 11 (/+5V) in schematic
+    Local override; warning
+    @(206.0000 mm, 75.0000 mm): Footprint X3
+[net_conflict]: No pad found for pin 7 (/+7V) in schematic
+    Local override; warning
+    @(206.0000 mm, 75.0000 mm): Footprint X3
+[net_conflict]: No pad found for pin 8 (/+7V) in schematic
+    Local override; warning
+    @(206.0000 mm, 75.0000 mm): Footprint X3
+[net_conflict]: No pad found for pin 3 (/+15V) in schematic
+    Local override; warning
+    @(206.0000 mm, 75.0000 mm): Footprint X3
+[net_conflict]: No pad found for pin 1 (/+48V) in schematic
+    Local override; warning
+    @(206.0000 mm, 75.0000 mm): Footprint X3
+[net_conflict]: No pad found for pin 5 (/-15V) in schematic
+    Local override; warning
+    @(206.0000 mm, 75.0000 mm): Footprint X3
+[net_conflict]: No pad found for pin 2 (/RET_C) in schematic
+    Local override; warning
+    @(206.0000 mm, 75.0000 mm): Footprint X3
+[net_conflict]: No pad found for pin 4 (/RET_C) in schematic
+    Local override; warning
+    @(206.0000 mm, 75.0000 mm): Footprint X3
+[net_conflict]: No pad found for pin 6 (/RET_C) in schematic
+    Local override; warning
+    @(206.0000 mm, 75.0000 mm): Footprint X3
+[net_conflict]: No pad found for pin 12 (/RET_D) in schematic
+    Local override; warning
+    @(206.0000 mm, 75.0000 mm): Footprint X3
+[net_conflict]: No pad found for pin 9 (/RET_D) in schematic
+    Local override; warning
+    @(206.0000 mm, 75.0000 mm): Footprint X3
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

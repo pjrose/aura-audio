@@ -1,0 +1,8 @@
+(footprint "GuardC_hold"(version 20240108)(generator "xrps")(layer "F.Cu")
+(property "Reference" "REF**"(at 0 0)(layer "F.Fab")(hide yes)(effects(font(size .8 .8)(thickness .12))))
+(property "Value" "GuardC_hold"(at 0 0)(layer "F.Fab")(hide yes)(effects(font(size .8 .8)(thickness .12))))
+(property "MPN" ""(at 0 0)(layer "F.Fab")(hide yes)(effects(font(size .8 .8)(thickness .12))))
+(attr exclude_from_pos_files)
+(fp_rect(start -6.0 -15.0)(end 6.0 15.0)(stroke(width 0.05)(type default))(fill none)(layer "F.Fab"))
+(fp_rect(start -6.4 -15.4)(end 6.4 15.4)(stroke(width 0.05)(type default))(fill none)(layer "F.CrtYd"))
+(fp_rect(start -6.18 -15.18)(end 6.18 15.18)(stroke(width 0.14)(type default))(fill none)(layer "F.SilkS")))

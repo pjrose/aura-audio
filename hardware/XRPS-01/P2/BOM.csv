@@ -1,0 +1,28 @@
+﻿refs,qty,manufacturer,MPN,DigiKey_US,source,status
+U1,1,Traco Power,THN 30-2411,1951-2305-ND,https://www.digikey.com/en/products/detail/traco-power/THN-30-2411/9383340,5 V 6 A isolated D. Thermal risk
+U2,1,Traco Power,THN 30-2412,1951-2307-ND,https://www.digikey.com/en/products/detail/traco-power/THN-30-2412/9383342,12 V 2.5 A isolated C
+U3 U4,2,Traco Power,THN 30-2413WI,1951-1708-ND,https://www.digikey.com/en/products/detail/traco-power/THN-30-2413WI/9382745,Two separate single 15 V 2 A modules
+U5,1,Traco Power,THN 30-2425WI,THN30-2425WI-ND,https://www.digikey.com/en/products/detail/traco-power/THN-30-2425WI/9345018,Balanced 625 mA halves. Series startup open
+U6,1,Traco Power,TSR 3-24150,1951-1320-ND,https://www.digikey.com/en/products/detail/traco-power/TSR-3-24150/9382353,Adjustable 3 A. Verify trim and filter
+C1 C2 C3 C4 C5 C6 C7,7,KEMET,C1210C226M3RACTU,399-C1210C226M3RACTUCT-ND,https://www.digikey.com/en/products/detail/kemet/C1210C226M3RACTU/3317484,22 uF 25 V X7R 1210 20 percent. Ripple test baseline
+C8 C9,2,KEMET,C1210C475K5RACTU,399-C1210C475K5RACTUCT-ND,https://www.digikey.com/en/products/detail/kemet/C1210C475K5RACTU/3095476,4.7 uF 50 V X7R 1210 10 percent
+D1 D2 D3 D4,4,STMicroelectronics,STPS5H100B-TR,497-6587-1-ND,https://www.digikey.com/en/products/detail/stmicroelectronics/STPS5H100B-TR/1865309,100 V 5 A provisional reverse shunts. Verify energy
+R1,1,Susumu,RG2012P-4221-B-T5,RG20P4.22KBCT-ND,https://www.digikey.com/en/products/detail/susumu/RG2012P-4221-B-T5/1240763,4.22 kohm 0.1 percent 0805 check trim
+R2 R3 R4 R5,4,Yageo,RC1206FR-074K7L,311-4.70KFRCT-ND,https://www.digikey.com/en/products/detail/yageo/RC1206FR-074K7L/728887,4.7 kohm 1 percent 1206
+R6 R7,2,Yageo,RC1206FR-0747KL,311-47.0KFRCT-ND,https://www.digikey.com/en/products/detail/yageo/RC1206FR-0747KL/731878,47 kohm 1 percent 1206
+J1,1,JST,B2P-VH,455-1639-ND,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2P-VH/926547,Vertical DC input. No mains
+J1-housing,1,JST,VHR-2N,455-VHR-2N-ND,https://www.digikey.com/en/products/detail/jst-sales-america-inc/VHR-2N/608624,Keyed pigtail
+J1-contact,2,JST,SVH-21T-P1.1,455-1133CT-ND,https://www.digikey.com/en/products/detail/jst-sales-america-inc/SVH-21T-P1-1/527368,"Crimp, 18-22 AWG. Verify insulation, tooling and cut-tape MOQ"
+Panel,1,Tensility,54-00064,839-54-00064-ND,https://www.digikey.com/en/products/detail/tensility/54-00064/6206245,Off board. Panel jack only. Lead interface and panel on hold
+Adapter,1,MEAN WELL,GST90A24-P1M,1866-2157-ND,https://www.digikey.com/en/products/detail/mean-well-usa-inc/GST90A24-P1M/7703720,Off board. Indexed stock conflicts. C13 cord separate. PE review
+X2-assembly,1,Behringer,Q81-00000-98176,,https://www.musictribeparts.com/pdf/behringer/XR18.pdf#page=27,"Preferred whole service loom if obtainable. X2 rows below describe this assembly, do not double count"
+X2,1,Chyao Shiunn,JS-4008-07,,https://www.chyaoshiunn.com.tw/files/B0396_01_D.pdf,W71-47107-06760 board-in housing. No generic header
+X2-board-contact,7,Chyao Shiunn,JS-4008-TP,,https://www.chyaoshiunn.com.tw/files/B0396_01_D.pdf,"Candidate only. Confirm against OEM JS-4008-T, R84-19056-06015"
+X2-main,1,Chyao Shiunn,JS-1121-07,,https://www.chyaoshiunn.com.tw/files/A0396_01_D.pdf,Mates to main JS1120-07. Confirm housing code and locking
+X2-main-contact,7,Chyao Shiunn,JS-1121-T,,https://www.chyaoshiunn.com.tw/files/A0396_01_D.pdf,"Candidate only. Verify 18 AWG conductor, plating, OD and die"
+X2-wire,7,TBD,UL1007 18 AWG,,,OEM loom 150 mm nominal. Confirm length reference and continuity
+X3,1,Joint Tech,A2006WV-12P,,https://www.lcsc.com/product-detail/wire-to-board-connector_hr-joint-tech-elec-a2006wv-12p_C465373.html,"W71-23112-04751. C465373 sourcing exception. Verify key, stock and revision"
+X3-loom,1,Behringer,Q81-00000-04037,,https://www.musictribeparts.com/pdf/behringer/XR18.pdf#page=27,Candidate ADC cable only. Preserve original. Exact mate and current open
+A1 A2 A3,,,,,,Open test interfaces. Protection circuits missing. Do not jumper
+TP1 TP2 TP3 TP4 TP5 TP6 TP7,,,,,,Copper probes only
+System,,,,,,"Filtering, retention, panel, harnesses, thermal solution and mounting open"

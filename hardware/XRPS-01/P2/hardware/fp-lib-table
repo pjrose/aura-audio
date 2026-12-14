@@ -1,0 +1,4 @@
+(fp_lib_table
+ (version 7)
+ (lib (name "XRPS")(type "KiCad")(uri "${KIPRJMOD}/libraries/XRPS.pretty")(options "")(descr "XRPS study"))
+)

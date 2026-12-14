@@ -1,0 +1,10 @@
+122 terminals on 39 symbols match review vectors including all 19 OEM harness pins.
+PCB pad nets and MPNs agree. X2, X3 and J1 hole centers, pin 1 and drills checked. No mounting drills.
+163 segments, 24 vias, 10 filled zones, 14 four-layer keepouts. Minimum via edge to SMD land 0.339 mm.
+C and D returns distinct. The input and output rails on opposite sides of A1, A2, A3 remain open. No bypass.
+ERC 0. DRC 0. Unconnected 0. Schematic parity errors 0. No project exclusions.
+5 V mesh sensitivity 0.010 milliohm max. Copper estimate only.
+STEP 150.0 x 80.0 mm. All 56 modeled leads align with the corresponding pads.
+top render 2384 x 1432 pixels.
+bottom render 2384 x 1432 pixels.
+P2 digital checks only. NOT FOR FABRICATION. Open protection, fit, cables, operating limits, safety and independent review pending.

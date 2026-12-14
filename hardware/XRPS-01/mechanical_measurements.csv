@@ -1,0 +1,19 @@
+feature,x_mm,y_mm,diameter_mm,height_or_value_mm,uncertainty_mm,verified,notes
+Board width,,,,,,NO,Record physical measurement; no photo estimates
+Board height,,,,,,NO,Record physical measurement; no photo estimates
+Board thickness,,,,,,NO,Record physical measurement; no photo estimates
+M1,,,,,,NO,Record physical measurement; no photo estimates
+M2,,,,,,NO,Record physical measurement; no photo estimates
+M3,,,,,,NO,Record physical measurement; no photo estimates
+M4,,,,,,NO,Record physical measurement; no photo estimates
+Additional hole or bond point,,,,,,NO,Record physical measurement; no photo estimates
+X2 pin 1,,,,,,NO,Record physical measurement; no photo estimates
+X3 pin 1,,,,,,NO,Record physical measurement; no photo estimates
+X4 contact 1,,,,,,NO,Record physical measurement; no photo estimates
+PE bond,,,,,,NO,Record physical measurement; no photo estimates
+Standoff height,,,,,,NO,Record physical measurement; no photo estimates
+Max top clearance,,,,,,NO,Record physical measurement; no photo estimates
+Max bottom clearance,,,,,,NO,Record physical measurement; no photo estimates
+Cover clearance,,,,,,NO,Record physical measurement; no photo estimates
+Harness exit clearance,,,,,,NO,Record physical measurement; no photo estimates
+Lower two screw center spacing,,,,,,NO,Record physical measurement; no photo estimates

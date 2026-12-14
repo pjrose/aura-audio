@@ -1,0 +1,25 @@
+connector,pin,schematic_net,physical_verified,notes,domain,board_side,mating_face,observed_owner_color,allocated_A,pin1_evidence
+J1,1,JACK_P,NO,Internal DC pigtail only,input,P2 top view 1 west,Latch north in board view. Confirm cable.,unobserved,TBD,P2 design choice
+J1,2,BUS_RTN,NO,Internal DC pigtail only,input,P2 top view 1 west,Latch north in board view. Confirm cable.,unobserved,TBD,P2 design choice
+X2,1,+15V,NO,JS-4008-07 board-in. Duplicate loom only. 4=D 5=C.,C,P2 top view 1 north,Board-in. No detachable face at PSU.,unobserved,TBD,Parts p27 red 1. RSD X2 red end.
+X2,2,+5V,NO,JS-4008-07 board-in. Duplicate loom only. 4=D 5=C.,D,P2 top view 1 north,Board-in. No detachable face at PSU.,unobserved,TBD,Parts p27 red 1. RSD X2 red end.
+X2,3,+5V,NO,JS-4008-07 board-in. Duplicate loom only. 4=D 5=C.,D,P2 top view 1 north,Board-in. No detachable face at PSU.,unobserved,TBD,Parts p27 red 1. RSD X2 red end.
+X2,4,RET_D,NO,JS-4008-07 board-in. Duplicate loom only. 4=D 5=C.,D,P2 top view 1 north,Board-in. No detachable face at PSU.,unobserved,TBD,Parts p27 red 1. RSD X2 red end.
+X2,5,RET_C,NO,JS-4008-07 board-in. Duplicate loom only. 4=D 5=C.,C,P2 top view 1 north,Board-in. No detachable face at PSU.,unobserved,TBD,Parts p27 red 1. RSD X2 red end.
+X2,6,-15V,NO,JS-4008-07 board-in. Duplicate loom only. 4=D 5=C.,C,P2 top view 1 north,Board-in. No detachable face at PSU.,unobserved,TBD,Parts p27 red 1. RSD X2 red end.
+X2,7,+48V,NO,JS-4008-07 board-in. Duplicate loom only. 4=D 5=C.,C,P2 top view 1 north,Board-in. No detachable face at PSU.,unobserved,TBD,Parts p27 red 1. RSD X2 red end.
+X3,1,+48V,NO,A2006WV-12P. Verify actual latch and ADC mapping.,C,P2 top view 1 north,P2 pin 1 right when HR face down in top view. Confirm cable.,unobserved,TBD,p27 ADC cable red 1. Verify PSU end.
+X3,2,RET_C,NO,A2006WV-12P. Verify actual latch and ADC mapping.,C,P2 top view 1 north,P2 pin 1 right when HR face down in top view. Confirm cable.,unobserved,TBD,p27 ADC cable red 1. Verify PSU end.
+X3,3,+15V,NO,A2006WV-12P. Verify actual latch and ADC mapping.,C,P2 top view 1 north,P2 pin 1 right when HR face down in top view. Confirm cable.,unobserved,TBD,p27 ADC cable red 1. Verify PSU end.
+X3,4,RET_C,NO,A2006WV-12P. Verify actual latch and ADC mapping.,C,P2 top view 1 north,P2 pin 1 right when HR face down in top view. Confirm cable.,unobserved,TBD,p27 ADC cable red 1. Verify PSU end.
+X3,5,-15V,NO,A2006WV-12P. Verify actual latch and ADC mapping.,C,P2 top view 1 north,P2 pin 1 right when HR face down in top view. Confirm cable.,unobserved,TBD,p27 ADC cable red 1. Verify PSU end.
+X3,6,RET_C,NO,A2006WV-12P. Verify actual latch and ADC mapping.,C,P2 top view 1 north,P2 pin 1 right when HR face down in top view. Confirm cable.,unobserved,TBD,p27 ADC cable red 1. Verify PSU end.
+X3,7,+7V,NO,A2006WV-12P. Verify actual latch and ADC mapping.,C,P2 top view 1 north,P2 pin 1 right when HR face down in top view. Confirm cable.,unobserved,TBD,p27 ADC cable red 1. Verify PSU end.
+X3,8,+7V,NO,A2006WV-12P. Verify actual latch and ADC mapping.,C,P2 top view 1 north,P2 pin 1 right when HR face down in top view. Confirm cable.,unobserved,TBD,p27 ADC cable red 1. Verify PSU end.
+X3,9,RET_D,NO,A2006WV-12P. Verify actual latch and ADC mapping.,D,P2 top view 1 north,P2 pin 1 right when HR face down in top view. Confirm cable.,unobserved,TBD,p27 ADC cable red 1. Verify PSU end.
+X3,10,+5V,NO,A2006WV-12P. Verify actual latch and ADC mapping.,D,P2 top view 1 north,P2 pin 1 right when HR face down in top view. Confirm cable.,unobserved,TBD,p27 ADC cable red 1. Verify PSU end.
+X3,11,+5V,NO,A2006WV-12P. Verify actual latch and ADC mapping.,D,P2 top view 1 north,P2 pin 1 right when HR face down in top view. Confirm cable.,unobserved,TBD,p27 ADC cable red 1. Verify PSU end.
+X3,12,RET_D,NO,A2006WV-12P. Verify actual latch and ADC mapping.,D,P2 top view 1 north,P2 pin 1 right when HR face down in top view. Confirm cable.,unobserved,TBD,p27 ADC cable red 1. Verify PSU end.
+X4,1,L/N TBD,NO,OEM only. L/N position unknown. PE separate.,primary,TBD,TBD,unobserved,TBD,Unknown
+X4,2,NO CONTACT,NO,OEM only. L/N position unknown. PE separate.,primary,TBD,TBD,unobserved,TBD,Unknown
+X4,3,L/N TBD,NO,OEM only. L/N position unknown. PE separate.,primary,TBD,TBD,unobserved,TBD,Unknown
