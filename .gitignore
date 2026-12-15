@@ -1,0 +1,7 @@
+.work/
+__pycache__/
+*.kicad_prl
+*.lck
+~*
+*-backups/
+/build/

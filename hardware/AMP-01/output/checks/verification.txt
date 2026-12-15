@@ -1,0 +1,54 @@
+P0 offline review only. No installed hardware.
+Python 3.12.16
+test_bad_edges (__main__.CaptureTests.test_bad_edges) ... ok
+test_bipolar_transient (__main__.CaptureTests.test_bipolar_transient) ... ok
+test_combined_worst_edges (__main__.CaptureTests.test_combined_worst_edges) ... ok
+test_invalid_record (__main__.CaptureTests.test_invalid_record) ... ok
+test_late_reset_or_insufficient_rails (__main__.CaptureTests.test_late_reset_or_insufficient_rails) ... ok
+test_nominal_rc_and_storage (__main__.CaptureTests.test_nominal_rc_and_storage) ... ok
+test_stock_warning_screen (__main__.CaptureTests.test_stock_warning_screen) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.094s
+
+OK
+{
+  "R57_C82_to_0p3_us": [
+    107.27397686544091,
+    120.39728043259362,
+    133.76137856061152
+  ],
+  "U7_at_15V_ideal": {
+    "9100": {
+      "unloaded_V": 3.9919354838709675,
+      "min_V": 3.9336169529619522,
+      "max_V": 4.050802139037433,
+      "Rth_ohm": 2421.7741935483873,
+      "MR_low_max_V": 1.1975806451612903,
+      "MR_high_min_V": 2.794354838709677,
+      "MR_current_at_100ns_per_V_A": 1.0
+    },
+    "12000": {
+      "unloaded_V": 3.235294117647059,
+      "min_V": 3.184831351140573,
+      "max_V": 3.286334056399132,
+      "Rth_ohm": 2588.235294117647,
+      "MR_low_max_V": 0.9705882352941176,
+      "MR_high_min_V": 2.264705882352941,
+      "MR_current_at_100ns_per_V_A": 1.0
+    }
+  }
+}
+15.2.0
+PASS  synthetic AMP-01 codec, startup, interlocks, latch, link, standby
+14.3.1
+PASS  Cortex-M33 policy object only, no board firmware or binary
+10.0.6
+Found 0 violations
+Saved ERC Report to ./.work/amp/verify/ERC.rpt
+PASS  shared inhibits, channel ownership, fault paths and isolated TI reference fragment
+Found 0 violations
+Found 0 unconnected items
+Saved DRC Report to ./.work/amp/verify/DRC.rpt
+PASS  six all-layer reservations. No components, drills or routed PCB verified.
+PASS  KiCad rejected all 24 synthetic tracks across six keepouts and four copper layers

@@ -1,0 +1,16 @@
+item,what_to_record,installed_evidence,status,reference_only
+Enclosure,Space and available mounting surfaces,Owner reports ample room in custom enclosure 2026-12-14,PARTIAL,120 x 80 mm study only
+Enclosure,Coordinates cable lengths strain relief heatsink air and standoffs,,UNKNOWN,Keep isolated service access to S1
+EVM A,Photo IDs top bottom board revision U4 and U7 marking,,UNKNOWN,TPA3255EVM per handoff
+EVM B,Photo IDs top bottom board revision U4 and U7 marking,,UNKNOWN,TPA3255EVM per handoff
+EVM A,Role input configuration actual load and output links J5 J6 J7 J8 J16 J17 J21 J22-J25,,UNKNOWN,Do not assume stereo or mono
+EVM B,Role input configuration actual load and output links J5 J6 J7 J8 J16 J17 J21 J22-J25,,UNKNOWN,Do not assume stereo or mono
+EVM A,S1 positions U7.5 U7.3 U4.18 R32 R26 R6 C83 C82 R57 R30 J13 J28 R67 and valid readback points,,UNKNOWN,Check TI discrepancies
+EVM B,S1 positions U7.5 U7.3 U4.18 R32 R26 R6 C83 C82 R57 R30 J13 J28 R67 and valid readback points,,UNKNOWN,Check TI discrepancies
+PSU A,Model label polarity min nominal max current limit PGOOD enable DC lead fuse and chassis reference,,UNKNOWN,No nominal assumption
+PSU B,Model label polarity min nominal max current limit PGOOD enable DC lead fuse and chassis reference,,UNKNOWN,Establish whether shared with A
+XR18,Model revision powered connections analog routing sub feed PSU identity accessible LV warning and analog reference,,UNKNOWN,No internal access or XRPS dependency
+Power tree,Which loads share switched power and DC returns. Verify bonding shields and signal paths with all cables accounted for,,UNKNOWN,Leave PE unchanged
+Auxiliary,Independent LV source voltage tolerance isolation power budget decay and effective storage,,UNKNOWN,No power from front panel
+Host,NXP UART availability pinmux voltage levels cable route shielding and isolation,,UNKNOWN,Separate from AFP-01 USB
+Bench,Qualified operator approval IDs rated floating probes scope analyzer loads fixtures and calibration,,UNKNOWN,No speakers

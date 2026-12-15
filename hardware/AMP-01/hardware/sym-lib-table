@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "AMP") (type "KiCad") (uri "${KIPRJMOD}/libraries/AMP.kicad_sym") (options "") (descr "P0 logical functions only"))
+)
